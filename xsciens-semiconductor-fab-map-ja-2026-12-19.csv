@@ -1,0 +1,264 @@
+﻿メーカー,拠点名,所在地,国,国コード,種類,回路線幅_nm,ウエハー径_mm,状態,稼働開始年,確認状況,先端パッケージ・HBM,投資額,補助金・支援,生産能力,メモ,日程,出典,出典URL
+TSMC,Fab 10 (上海松江),上海市松江区,中華人民共和国,CN,ロジック・ファウンドリ,150,200,稼働,2004,確認済み,,,,,,,,
+TSMC,Fab 16 (南京),南京市浦口区,中華人民共和国,CN,ロジック・ファウンドリ,16,300,稼働,2018,確認済み,,,,,,,,
+TSMC,ESMC (ドレスデン),独ドレスデン,ドイツ,DE,ロジック・ファウンドリ,16,300,建設中,2027,確認済み,,約100億ユーロ(TSMC 70%、Bosch・Infineon・NXP 各10%),50億ユーロ(独政府、2024年8月EU承認),月4万枚(2029年末目標),車載・産業向け。2027年末の生産開始を目指す,2023-08 発表; 2024-08 着工; 2027Q4 量産; 2029Q4 フル稼働,heise (2024-08) | GTAI (2024-08-20),https://heise.de/-9841754 | https://www.gtai.de/en/meta/press/tsmc-breaks-ground-secures-subsidy-for-german-plant-1813224
+TSMC,JASM Fab 1 (熊本),熊本県菊陽町,日本,JP,ロジック・ファウンドリ,12,300,稼働,2024,確認済み,,86億ドル,"最大4,760億円",月5.5万枚(12インチ換算),22/28nm・12/16nm。2024年12月に初出荷、主に国内顧客向け,2021-11 発表; 2024-12 稼働・初出荷,電波新聞 (2024-07-25),https://dempa-digital.com/article/577421
+TSMC,JASM Fab 2 (熊本),熊本県菊陽町,日本,JP,ロジック・ファウンドリ,6,300,建設中,2027,確認済み,,"約139億ドル(約2兆1,250億円)","最大約7,320億円",,6〜7nmなど。2025年10月に本体着工、2027年12月稼働予定。量産開始は市場状況を見て判断,2024-02 発表; 2025-10 着工; 2027-12 稼働・初出荷,時事通信/ビジネス+IT (2025-10-24) | 中央社 (2024-02-24),https://www.sbbit.jp/article/refers/173982 | https://www.cna.com.tw/news/afe/202402240135.aspx
+TSMC,Advanced Backend Fab 1 (新竹),新竹市,台湾,TW,後工程,,,稼働,2016,確認済み,はい,,,,,,,
+TSMC,Advanced Backend Fab 2 (台南),台南市,台湾,TW,後工程,,,稼働,2019,確認済み,はい,,,,,,,
+TSMC,Advanced Backend Fab 3 (龍潭),桃園市龍潭区,台湾,TW,後工程,,,稼働,2012,確認済み,はい,,,,,,,
+TSMC,Advanced Backend Fab 5 (台中),台中市,台湾,TW,後工程,,,稼働,2022,確認済み,はい,,,,,,,
+TSMC,Advanced Backend Fab 6 (竹南),苗栗県竹南鎮,台湾,TW,後工程,,,稼働,2022,確認済み,はい,,,,,,,
+TSMC,Advanced Packaging 7 AP7 (嘉義),嘉義県太保市,台湾,TW,後工程,,,建設中,2026,確認済み,はい,,,,2025年12月に開所式。第2期は2026年に生産開始、第1期(Apple向けWMCM)は2027年量産(報道),2025-12 稼働・初出荷; 2027 量産,TrendForce (2025-12-04),https://www.trendforce.com/news/2025/12/04/news-tsmc-speeds-advanced-packaging-ap7-targets-2026-output-arizona-p6-eyed-for-u-s-packaging-hub/
+TSMC,Advanced Packaging 8 AP8 (台南),台南市,台湾,TW,後工程,,,稼働,2023,未確認,はい,,,,,,,
+TSMC,Fab 12 GigaFab (新竹),新竹市,台湾,TW,ロジック・ファウンドリ,16,300,稼働,2001,確認済み,,,,,,,,
+TSMC,Fab 14 GigaFab (台南),台南市,台湾,TW,ロジック・ファウンドリ,16,300,稼働,2010,確認済み,,,,,,,,
+TSMC,Fab 15 GigaFab (台中),台中市,台湾,TW,ロジック・ファウンドリ,7,300,稼働,2012,確認済み,,,,,,,,
+TSMC,Fab 18 GigaFab (台南),台南市,台湾,TW,ロジック・ファウンドリ,3,300,稼働,2020,確認済み,,,,,,,,
+TSMC,Fab 2 / Fab 5 (新竹),新竹市,台湾,TW,ロジック・ファウンドリ,500,200,稼働,1990,確認済み,,,,,,,,
+TSMC,Fab 20 (新竹宝山),新竹県宝山郷,台湾,TW,ロジック・ファウンドリ,2,300,稼働,2025,確認済み,,,,,,,,
+TSMC,Fab 22 (高雄),高雄市,台湾,TW,ロジック・ファウンドリ,2,300,稼働,2025,確認済み,,,,,,,,
+TSMC,Fab 25 (台中),台中市,台湾,TW,ロジック・ファウンドリ,1.4,300,建設中,2028,確認済み,,,,第1工場 月5万枚(計画),A14(1.4nm)の主力拠点。4工場を計画、2028年後半の量産を目指す,2025Q4 着工; 2028H2 量産,Taipei Times (2025-07-20) | TrendForce (2025-10-07),https://www.taipeitimes.com/News/front/archives/2025/07/20/2003840583 | https://www.trendforce.com/news/2025/10/07/news-tsmc-kaohsiung-fab-hits-2nm-trial-production-ahead-of-schedule-a14-reportedly-under-evaluation/
+TSMC,Fab 3 (新竹),新竹市,台湾,TW,ロジック・ファウンドリ,250,200,稼働,1995,確認済み,,,,,,,,
+TSMC,Fab 6 (台南),台南市,台湾,TW,ロジック・ファウンドリ,180,200,稼働,2000,確認済み,,,,,,,,
+TSMC,Fab 8 (新竹),新竹市,台湾,TW,ロジック・ファウンドリ,180,200,稼働,1998,確認済み,,,,,,,,
+TSMC,Arizona Advanced Packaging (AP1),米アリゾナ州フェニックス,アメリカ合衆国,US,後工程,,,建設中,2029,確認済み,はい,,,,TSMCの米国初の先端パッケージ工場。2026年初めに建設開始。まずSoICとCoW、2029年までにCoWoSと3D-ICに対応。最終工程(oS)はAmkorに委託の方針(報道),2026Q1 着工; 2029 稼働・初出荷,TrendForce (2025-12-04) | AnySilicon (2026-12) | Silicon UK | TrendForce (2025-08-26),https://www.trendforce.com/news/2025/12/04/news-tsmc-speeds-advanced-packaging-ap7-targets-2026-output-arizona-p6-eyed-for-u-s-packaging-hub/ | https://anysilicon.com/news/tsmc-breaks-ground-on-fifth-arizona-fab-as-us-investment-reaches-265-billion/ | https://www.silicon.co.uk/workspace/components/tsmc-arizona-packaging-629579 | https://www.trendforce.com/news/2025/08/26/news-tsmc-reportedly-fast-tracks-u-s-packaging-plants-for-2h26-construction-2028-production/
+TSMC,Arizona Fab 21 Phase 1,米アリゾナ州フェニックス,アメリカ合衆国,US,ロジック・ファウンドリ,4,300,稼働,2024,確認済み,,"アリゾナ全体で総額1,650億ドル(工場・先端パッケージ工場2棟・研究開発拠点)",CHIPS法: 3工場で直接補助66億ドル+融資50億ドル。第1工場分は29億ドル(融資を含む),,4nm。AppleやNVIDIAのBlackwell向けの生産を開始(報道)。2025年6月にCHIPS法の完了確認を受けた先端ロジック工場とみられる,2020-05 発表; 2024Q4 稼働・初出荷,GAO-26-107882 (2025-12) | Focus Taiwan (2026-01-15) | TrendForce (2025-08-26),https://files.gao.gov/reports/GAO-26-107882/index.html | https://focustaiwan.tw/business/202601150025 | https://www.trendforce.com/news/2025/08/26/news-tsmc-reportedly-fast-tracks-u-s-packaging-plants-for-2h26-construction-2028-production/
+TSMC,Arizona Fab 21 Phase 2,米アリゾナ州フェニックス,アメリカ合衆国,US,ロジック・ファウンドリ,3,300,建設中,2027,確認済み,,,CHIPS法: 64億ドル(融資を含む),,3nm。建屋は2025年に完成、2026年に装置を搬入中。量産は2027年後半に前倒し(魏哲家会長、2026年1月),2022-12 発表; 2025 建屋完成; 2026 装置搬入; 2027H2 量産,Focus Taiwan (2026-01-15) | AZ Big Media (2025-10) | GAO-26-107882 (2025-12),https://focustaiwan.tw/business/202601150025 | https://azbigmedia.com/business/tsmc-arizona-accelerates-production-timeline-as-earnings-soar/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+TSMC,Arizona Fab 21 Phase 3,米アリゾナ州フェニックス,アメリカ合衆国,US,ロジック・ファウンドリ,2,300,建設中,2028,確認済み,,,CHIPS法: 22億ドル(融資を含む),,2nm・A16世代の予定。2025年4月着工、2026年中に装置搬入を始める計画。量産時期は未公表,2025-04 着工; 2026 装置搬入,Focus Taiwan (2026-01-15) | AZ Big Media (2025-10) | GAO-26-107882 (2025-12),https://focustaiwan.tw/business/202601150025 | https://azbigmedia.com/business/tsmc-arizona-accelerates-production-timeline-as-earnings-soar/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+TSMC,Arizona Fab 21 Phase 4-6,米アリゾナ州フェニックス,アメリカ合衆国,US,ロジック・ファウンドリ,1.6,300,計画,2030,未確認,,,,,第4工場と先端パッケージ工場の許可を申請中(2026年1月),2025-03 発表,Focus Taiwan (2026-01-15),https://focustaiwan.tw/business/202601150025
+TSMC,WaferTech (ワシントン州カマス),米ワシントン州カマス,アメリカ合衆国,US,ロジック・ファウンドリ,180,200,稼働,1998,確認済み,,,,,,,,
+サムスン電子,Suzhou Samsung Semiconductor,蘇州市,中華人民共和国,CN,後工程,,,稼働,1995,確認済み,,,,,,,,
+サムスン電子,Xi'an NAND packaging,西安市,中華人民共和国,CN,後工程,,,稼働,2014,確認済み,,,,,,,,
+サムスン電子,Xi'an X1 (NAND),西安市,中華人民共和国,CN,メモリ,,300,稼働,2014,確認済み,,,,,,,,
+サムスン電子,Xi'an X2 (NAND),西安市,中華人民共和国,CN,メモリ,,300,稼働,2021,確認済み,,,,,,,,
+サムスン電子,Cheonan Campus,天安市,大韓民国,KR,後工程,,,稼働,1990,確認済み,はい,HBM設備の刷新に約10兆ウォン(報道),,,旧LCDラインを含む後工程のスペースをHBMパッケージに転換し、通常のメモリモジュールは外部に委託(報道),,TrendForce (2026-09-16) | Herald (2026-06-23),https://trendforce.com/news/2026/09/16/news-samsung-reportedly-shifts-cheonan-capacity-to-hbm-packaging-outsource-conventional-memory-modules | https://mbiz.heraldcorp.com/article/10785522
+サムスン電子,Giheung Line 6,龍仁市,大韓民国,KR,メモリ,,200,稼働,1990,確認済み,,,,,,,,
+サムスン電子,Giheung S1 Line,龍仁市,大韓民国,KR,ロジック・ファウンドリ,28,300,稼働,2005,確認済み,,,,,,,,
+サムスン電子,Hwaseong Line 13,華城市,大韓民国,KR,メモリ,,300,稼働,2010,未確認,,,,,,,,
+サムスン電子,Hwaseong Line 15 (EUV DRAM),華城市,大韓民国,KR,メモリ,14,300,稼働,2020,確認済み,,,,,,,,
+サムスン電子,Hwaseong Line 17,華城市,大韓民国,KR,メモリ,,300,稼働,2011,未確認,,,,,,,,
+サムスン電子,Hwaseong S3 Line,華城市,大韓民国,KR,ロジック・ファウンドリ,3,300,稼働,2018,確認済み,,,,,,,,
+サムスン電子,Hwaseong V1 Line (EUV),華城市,大韓民国,KR,ロジック・ファウンドリ,7,300,稼働,2020,確認済み,,,,,,,,
+サムスン電子,Onyang Campus,牙山市,大韓民国,KR,後工程,,,稼働,1990,確認済み,,,,,,,,
+サムスン電子,Onyang HBM packaging expansion,牙山市,大韓民国,KR,後工程,,,建設中,2028,確認済み,はい,46兆ウォン(建屋6兆ウォン+装置40兆ウォン、段階的に投資),,,HBM専用のパッケージ工場で5ライン、HBM4Eなどを生産。2026年11月12日起工、当初より1年早い2028年6月の稼働を目指す,2026-11 着工; 2028-06 稼働・初出荷,TrendForce (2026-11-12) | TechNode Global (2026-11-15),https://www.trendforce.com/news/?p=66554 | https://technode.global/2026/11/15/samsung-breaks-ground-hbm-packaging-plant/
+サムスン電子,Pyeongtaek P1,平沢市,大韓民国,KR,メモリ,,300,稼働,2017,確認済み,,,,,,,,
+サムスン電子,Pyeongtaek P2 (foundry+NAND),平沢市,大韓民国,KR,ロジック・ファウンドリ,5,300,稼働,2020,確認済み,,,,,,,,
+サムスン電子,Pyeongtaek P3,平沢市,大韓民国,KR,メモリ,,300,稼働,2022,確認済み,,,,,,,,
+サムスン電子,Pyeongtaek P4,平沢市,大韓民国,KR,メモリ,12,300,稼働,2025,確認済み,,,,,,,,
+サムスン電子,Pyeongtaek P5,平沢市,大韓民国,KR,メモリ,,300,建設中,2028,確認済み,,約60兆ウォン(報道),,,第1・第2工場を建設中、2028年の量産を目指す,2028 量産,TrendForce | edaily (2026-08),https://www.trendforce.com/news/?p=48473 | https://en.edaily.co.kr/news/eda202608115754/
+サムスン電子,Austin S2 Line,オースティン,アメリカ合衆国,US,ロジック・ファウンドリ,14,300,稼働,2007,確認済み,,,CHIPS法: 4億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+サムスン電子,Taylor Fab,テイラー,アメリカ合衆国,US,ロジック・ファウンドリ,2,300,建設中,2027,確認済み,,当初170億ドル(2021年発表)。第2工場などを含め計画は370億ドル規模(報道),CHIPS法: 第1工場22.5億ドル・第2工場19.45億ドル・研究開発1.05億ドル,,2nm。テスラのAI5/AI6を生産する165億ドルの契約(2025年7月)。2026年4月に装置搬入式、2026年末に稼働準備、量産は2027年の見込み,2021-11 発表; 2022 着工; 2026-04 装置搬入; 2027 量産,GAO-26-107882 (2025-12) | TechPowerUp (2026-10-16) | Tom's Hardware,https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.techpowerup.com/353801/ | https://www.tomshardware.com/uk/tech-industry/samsungs-fab-roadmap-examined
+サムスン電子,Taylor Fab 2,テイラー,アメリカ合衆国,US,ロジック・ファウンドリ,,300,建設中,2030,確認済み,,,CHIPS法: 19.45億ドル,,2026年11月着工予定と報道。第1工場の1.5倍の規模、2030年の量産を目指す,2026-11 着工; 2030 量産,TechPowerUp (2026-10-16) | GAO-26-107882 (2025-12),https://www.techpowerup.com/353801/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+サムスン電子,Hanoi/Thai Nguyen chip testing plant,ハノイ,ベトナム,VN,後工程,,,計画,2027,未確認,,,,,,,,
+インテル,Chengdu (CD1/CD6),成都,中華人民共和国,CN,後工程,,,稼働,2005,確認済み,,,,,,,,
+インテル,Costa Rica (CRAT),ヘレディア,コスタリカ,CR,後工程,,,稼働,1997,確認済み,,,,,,,,
+インテル,Fab 24,ライクスリップ,アイルランド,IE,ロジック・ファウンドリ,14,300,稼働,2006,確認済み,,,,,,,,
+インテル,Fab 34,ライクスリップ,アイルランド,IE,ロジック・ファウンドリ,3,300,稼働,2023,確認済み,,,,,,,,
+インテル,Fab 28,キリヤト・ガト,イスラエル,IL,ロジック・ファウンドリ,7,300,稼働,2008,確認済み,,,,,,,,
+インテル,Fab 38,キリヤト・ガト,イスラエル,IL,ロジック・ファウンドリ,7,300,計画,,未確認,,,,,250億ドルの拡張計画は2024年から停止中。イスラエル政府は2025年に補助4.25億ドルを取り消し(報道),2023-06 発表; 2024 計画停止,TrendForce (2026-07-31) | Tom's Hardware,https://www.trendforce.com/news/?p=61817 | https://www.tomshardware.com/uk/tech-industry/semiconductors/intels-fab-roadmap-examined
+インテル,Kulim (KMDSDP/KM5),クリム,マレーシア,MY,後工程,,,稼働,2010,確認済み,,,,,,,,
+インテル,Penang Pelican (Foveros/EMIB),ペナン,マレーシア,MY,後工程,,,建設中,2026,確認済み,はい,RM120億(約29億ドル)の先端パッケージ工場。2021年に70億ドルの投資を表明,,,建屋は99%完成。2026年中に第1期(EMIB・Foverosの組立・テスト)を開始,2021-12 発表; 2026 稼働・初出荷,CRN Asia (2026) | evertiq (2025-12),https://www.crnasia.com/news/2026/components-and-peripherals/intel-s-malaysian-packaging-complex-set-for-first-phase-oper | https://evertiq.com/news/2025-12-03-intel-to-invest-additional-208-million-in-malaysia
+インテル,D1D,ヒルズボロ,アメリカ合衆国,US,ロジック・ファウンドリ,4,300,稼働,2003,確認済み,,,,,,,,
+インテル,D1X,ヒルズボロ,アメリカ合衆国,US,ロジック・ファウンドリ,2,300,稼働,2013,確認済み,,,CHIPS法: オレゴン州の工場群に18.6億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+インテル,Fab 11X (packaging),リオランチョ,アメリカ合衆国,US,後工程,,,稼働,2021,確認済み,はい,,,,,,,
+インテル,Fab 12,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,14,300,稼働,2006,確認済み,,,,,,,,
+インテル,Fab 22,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,22,300,稼働,2002,確認済み,,,,,,,,
+インテル,Fab 32,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,10,300,稼働,2007,確認済み,,,,,,,,
+インテル,Fab 42,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,7,300,稼働,2020,確認済み,,,CHIPS法: 8億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+インテル,Fab 52,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,2,300,稼働,2025,確認済み,,,CHIPS法: 18.5億ドル。インテル向けCHIPS法補助の未払い分57億ドルは、2025年8月に米政府によるインテル株(9.9%)の取得資金に転換された。,,Intel 18A。2025年10月から量産立ち上げ,2021-03 発表; 2021-09 着工; 2025-10 稼働・初出荷,GAO-26-107882 (2025-12) | Tom's Hardware | Intel (2025-08-22),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.tomshardware.com/uk/tech-industry/semiconductors/intels-fab-roadmap-examined | https://www.intc.com/news-events/press-releases/detail/1748/intel-to-receive-8-9-billion-investment-from-u-s
+インテル,Fab 62,チャンドラー,アメリカ合衆国,US,ロジック・ファウンドリ,2,300,建設中,2028,確認済み,,,CHIPS法: 12.9億ドル(補助は2025年に出資へ転換),,,2021-03 発表; 2021-09 着工,GAO-26-107882 (2025-12) | Intel (2025-08-22),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.intc.com/news-events/press-releases/detail/1748/intel-to-receive-8-9-billion-investment-from-u-s
+インテル,Fab 9 (Foveros),リオランチョ,アメリカ合衆国,US,後工程,,,稼働,2024,確認済み,はい,,CHIPS法: ニューメキシコ州(リオランチョ)の先端パッケージに5億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+インテル,Ohio One Fab 27,ニューアルバニー,アメリカ合衆国,US,ロジック・ファウンドリ,1.4,300,建設中,2031,確認済み,,"第1期(2工場)280億ドル。最大1,000億ドル構想(2022年)",CHIPS法: 15億ドル。インテル向けCHIPS法補助の未払い分57億ドルは、2025年8月に米政府によるインテル株(9.9%)の取得資金に転換された。,,当初2025年稼働の計画から延期。第1工場は2030年完成・2030〜31年稼働、第2工場は2032年ごろ,2022-01 発表; 2022-09 着工; 2030 建屋完成; 2031 稼働・初出荷,DCD (2025-02) | GAO-26-107882 (2025-12),https://www.datacenterdynamics.com/en/news/intel-further-delays-28bn-ohio-chip-fabs-by-half-a-decade | https://files.gao.gov/reports/GAO-26-107882/index.html
+インテル,Ho Chi Minh City (VNAT),ホーチミン,ベトナム,VN,後工程,,,稼働,2010,確認済み,,,,,,,,
+SKハイニックス,Chongqing,重慶市,中華人民共和国,CN,後工程,,,稼働,2008,確認済み,,,,,,,,
+SKハイニックス,Dalian,大連市,中華人民共和国,CN,メモリ,,300,稼働,2020,確認済み,,,,,,,,
+SKハイニックス,Wuxi,無錫市,中華人民共和国,CN,メモリ,10,300,稼働,2006,確認済み,,,,,,,,
+SKハイニックス,Cheongju M11/M12/M15,清州市,大韓民国,KR,メモリ,,300,稼働,2018,確認済み,,,,,,,,
+SKハイニックス,Cheongju M15X,清州市,大韓民国,KR,メモリ,12,300,稼働,2025,確認済み,,,,,,,,
+SKハイニックス,Cheongju M17,清州市,大韓民国,KR,メモリ,,300,計画,2029,確認済み,,19.1兆ウォン,,,2027年2月着工、2028年12月に最初のクリーンルーム、2029年前半の稼働を目指す,2026-08 発表; 2027-02 着工; 2028-12 クリーンルーム稼働; 2029H1 量産,TrendForce (2026-08-07) | edaily (2026-08),https://www.trendforce.com/news/?p=62301 | https://en.edaily.co.kr/news/eda202608115754/
+SKハイニックス,Cheongju P&T3,清州市,大韓民国,KR,後工程,,,稼働,,確認済み,,,,,,,,
+SKハイニックス,Cheongju P&T7,清州市,大韓民国,KR,後工程,,,建設中,2027,確認済み,はい,19兆ウォン,,,HBMなどAIメモリ専用の先端パッケージ工場。DRAM工場M15Xと連携。2026年4月起工、2027年末に建屋完成、2028年にウエハーレベルパッケージを立ち上げ,2026-01 発表; 2026-04 着工; 2027Q4 建屋完成; 2028 量産,edaily (2026-08) | TrendForce (2026-04-22) | Korea Times (2026-01-13),https://en.edaily.co.kr/news/eda202608115754/ | https://www.trendforce.com/news/?p=56412 | https://www.koreatimes.co.kr/business/tech-science/20260113/sk-hynix-confirms-13-bil-packaging-fab-construction-in-cheongju
+SKハイニックス,Icheon M10/M14/M16,利川市,大韓民国,KR,メモリ,12,300,稼働,1983,確認済み,,,,,,,,
+SKハイニックス,Yongin Y1 cluster fab,龍仁市,大韓民国,KR,メモリ,,300,建設中,2027,確認済み,,第1工場の設備投資 約31兆ウォン(クラスター全体で約600兆ウォン・4工場),,,2025年2月着工、2027年2月に最初のクリーンルーム稼働,2024-07 発表; 2025-02 着工; 2027-02 クリーンルーム稼働,Korea JoongAng Daily | Korea Times (2025-02) | TrendForce (2026-08-07),https://www.koreajoongangdaily.com/business/sk-hynix-invests-151b-to-build-first-fab-plant-at-yongin-semiconductor-cluster/11961960 | https://koreatimes.co.kr/www/nation/2025/02/419_392925.html | https://www.trendforce.com/news/?p=62301
+SKハイニックス,Yongin Y2,龍仁市,大韓民国,KR,メモリ,,300,計画,2029,確認済み,,35.2兆ウォン,,,2027年7月着工、2029年6月に最初のクリーンルーム,2026-08 発表; 2027-07 着工; 2029-06 クリーンルーム稼働,TrendForce (2026-08-07),https://www.trendforce.com/news/?p=62301
+SKハイニックス,West Lafayette HBM packaging,ウェストラファイエット,アメリカ合衆国,US,後工程,,,建設中,2029,確認済み,はい,38.7億ドル(発表時)。報道では40億ドル超,CHIPS法: 補助4.5億ドル+融資5億ドル,,米国初のHBM先端パッケージ工場(2.5D)。2026年8月起工、2028年10月にクリーンルーム完成、2029年第3四半期からHBM4Eを量産,2024-04 発表; 2026-08 着工; 2028-10 クリーンルーム稼働; 2029Q3 量産,GAO-26-107882 (2025-12) | Korea Herald (2026-08) | The Next Web (2026-08-27),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.koreaherald.com/article/10854795 | https://thenextweb.com/news/sk-hynix-indiana-hbm-packaging-europe-lost-wroclaw-plant
+マイクロン,Xi'an,西安市,中華人民共和国,CN,後工程,,,稼働,2005,確認済み,,,,,,,,
+マイクロン,Sanand Gujarat ATMP,サナンド,インド,IN,後工程,,,建設中,2025,確認済み,,総額27.5億ドル,,,インド初の半導体組立・テスト工場,2023-06 発表,Autocar Pro (2024-02),https://www.autocarpro.in/news/govt-approves-three-semiconductor-plants-investment-pegged-at-rs-126-lakh-crore-119404
+マイクロン,Hiroshima,広島市,日本,JP,メモリ,,300,稼働,,確認済み,,,,,,,,
+マイクロン,Micron Hiroshima new cleanroom (EUV DRAM/HBM),広島市,日本,JP,メモリ,,300,建設中,2028,確認済み,はい,1.5兆円(2029年度まで),"最大5,360億円(経産省)",2030年までに月4万枚(ウエハー換算),1γ世代DRAMやHBM。2026年7月起工、2028年後半に装置搬入,2026-07 着工; 2028H2 装置搬入; 2030 フル稼働,EE Times Japan (2026-07-05) | ビジネス+IT (2026-07-05),https://eetimes.itmedia.co.jp/ee/articles/2607/06/news047.html | https://www.sbbit.jp/article/st/186009
+マイクロン,Muar Johor,ムアール,マレーシア,MY,後工程,,,稼働,,確認済み,,,,,,,,
+マイクロン,Penang Batu Kawan,ペナン,マレーシア,MY,後工程,,,稼働,,確認済み,,,,,,,,
+マイクロン,Penang Seberang Prai,ペナン,マレーシア,MY,後工程,,,稼働,,確認済み,,,,,,,,
+マイクロン,Micron Singapore NAND fab (double-story),シンガポール,シンガポール,SG,メモリ,,300,建設中,,確認済み,,約240億ドル(10年間),,,シンガポール初の2階建てウエハー工場。2026年1月に起工,2026-01 着工,Singapore EDB,https://www.edb.gov.sg/en/news-and-insights/insights/what-makes-singapore-a-prime-location-for-semiconductor-companies-driving-innovation
+マイクロン,Singapore HBM packaging,シンガポール,シンガポール,SG,メモリ,,,建設中,2026,確認済み,はい,70億ドル,,,シンガポール初のHBM先端パッケージ工場。2026年稼働、2027年から本格拡大,2025-01 着工; 2026 稼働・初出荷; 2027 量産,Singapore EDB,https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-7billion-hbm-facility-in-singapore.html
+マイクロン,Singapore NAND fab,シンガポール,シンガポール,SG,メモリ,,300,稼働,2011,確認済み,,,,,,,,
+マイクロン,Advanced Assembly and Test Taiwan 2 (AATT2),台中市,台湾,TW,後工程,,,稼働,2026,確認済み,はい,,,,HBMの先端パッケージとテスト。2025年9月着工、2026年10月15日開所,2025-09 着工; 2026-10 稼働・初出荷,Taipei Times (2026-11-03) | TrendForce (2026-10-02),https://www.taipeitimes.com/News/taiwan/archives/2026/11/03/2003867093 | https://trendforce.com/news/2026/10/02/news-micron-taiwan-investment-tops-nt1-6t-as-four-site-expansion-accelerates-nanya-adds-pingtung-project
+マイクロン,Taichung (Houli/Taichung),台中市,台湾,TW,メモリ,,300,稼働,,確認済み,,,,,,,,
+マイクロン,Tainan,台南市,台湾,TW,後工程,,,稼働,,確認済み,,,,,,,,
+マイクロン,Taoyuan,桃園市,台湾,TW,メモリ,,300,稼働,,確認済み,,,,,,,,
+マイクロン,Tongluo Miaoli,苗栗県,台湾,TW,後工程,,,稼働,,未確認,,,,,,,,
+マイクロン,Boise ID1 fab,ボイジー,アメリカ合衆国,US,メモリ,,300,建設中,2027,確認済み,,"米国全体で2,500億ドル超(2035年まで、2026年7月に引き上げ)",CHIPS法: 15億ドル,,最先端DRAM。最初のウエハー出荷は2027年半ばの見込み,2022-09 発表; 2023-10 着工; 2027 量産,Micron (2026-07-09) | GAO-26-107882 (2025-12) | Tom's Hardware,https://micron.gcs-web.com/node/50776 | https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s
+マイクロン,Boise ID2 fab,ボイジー,アメリカ合衆国,US,メモリ,,300,計画,2028,確認済み,,,CHIPS法: 12億ドル,,,,GAO-26-107882 (2025-12) | Micron (2026-07-09),https://files.gao.gov/reports/GAO-26-107882/index.html | https://micron.gcs-web.com/node/50776
+マイクロン,Clay NY fab,クレイ,アメリカ合衆国,US,メモリ,,300,建設中,2030,確認済み,,"最大4工場で1,000億ドル(ニューヨーク州史上最大の民間投資)",CHIPS法: 第1工場29億ドル・第2工場5億ドル,,環境審査などで約5年遅れ。2026年1月に起工式、7月に最初のコンクリート打設。第1工場は2030年、第2工場は2033年の予定,2022-10 発表; 2026-01 着工; 2030 量産,Micron (2026-07-09) | TrendForce (2026-01-08) | GAO-26-107882 (2025-12),https://micron.gcs-web.com/node/50776 | https://www.trendforce.com/news/?p=51306 | https://files.gao.gov/reports/GAO-26-107882/index.html
+マイクロン,Manassas VA,マナサス,アメリカ合衆国,US,メモリ,,300,稼働,1997,確認済み,,,CHIPS法: 2.75億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+キオクシア,Kitakami K1,北上市,日本,JP,メモリ,,300,稼働,2020,確認済み,,,,,,,,
+キオクシア,Kitakami K2,北上市,日本,JP,メモリ,,300,稼働,2025,確認済み,,"約7,200億円(四日市・北上の助成対象)","四日市・北上の設備投資に最大約2,430億円(2024年2月)",,サンディスクと共同。218層の第8世代BiCS FLASH。2025年9月稼働、2026年前半に本格出荷,2024-07 建屋完成; 2025-09 稼働・初出荷,キオクシア (2025-09-30) | EE Times Japan (2024-02-06),https://www.kioxia.com/ja-jp/about/news/2025/20250930-1.html | https://eetimes.itmedia.co.jp/ee/articles/2402/06/news172.html
+キオクシア,Kitakami K3,北上市,日本,JP,メモリ,,300,計画,2029,確認済み,,キオクシアとサンディスクが2032年までに国内で計画する約5兆円の一部(K3の金額は未公表),政府の支援が前提,,K2棟の南側に建てる第3製造棟。3次元フラッシュメモリBiCS FLASHを生産。2026年8月に土地などの整備を開始し、2029年度中の稼働を目指す,2026-08 発表; FY2029 稼働・初出荷,キオクシア (2026-08-27) | Impress Watch (2026-08-28),https://www.kioxia.com/ja-jp/about/news/2026/20260827-2.html | https://www.watch.impress.co.jp/docs/news/2136440.html
+キオクシア,Yokkaichi Fab2-6,四日市市,日本,JP,メモリ,,300,稼働,2000,確認済み,,,,,,,,
+キオクシア,Yokkaichi Fab7,四日市市,日本,JP,メモリ,,300,稼働,2022,確認済み,,,,,,,,
+SMIC,Ningbo Semiconductor Intl (NSI) JV,寧波市,中華人民共和国,CN,アナログ・パワー・センサー等,,200,稼働,2016,未確認,,,,,,,,
+SMIC,SMIC Beijing B1 Mega Fab (Fab 4/6),北京市,中華人民共和国,CN,ロジック・ファウンドリ,55,300,稼働,2004,確認済み,,,,,,,,
+SMIC,SMIC Beijing B2A,北京市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,稼働,2014,確認済み,,,,,,,,
+SMIC,SMIC Jingcheng Beijing (B3),北京市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,建設中,,確認済み,,,,,SMICは米蘭の装置規制下でも毎年1工場(12インチ月5万枚)を追加する方針(2025年),,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC Lingang Fab,上海市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,建設中,2021,確認済み,,,,,SMICは米蘭の装置規制下でも毎年1工場(12インチ月5万枚)を追加する方針(2025年),,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC SN1 (SMSC) Shanghai,上海市,中華人民共和国,CN,ロジック・ファウンドリ,14,300,稼働,2020,確認済み,,,,,,,,
+SMIC,SMIC Shanghai S1 Mega Fab (S1A/B/C),上海市,中華人民共和国,CN,ロジック・ファウンドリ,90,200,稼働,,確認済み,,,,,,,,
+SMIC,SMIC Shanghai S2 (Fab 8),上海市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,稼働,,確認済み,,,,,,,,
+SMIC,SMIC Shaoxing SMEC/United Nova,紹興市,中華人民共和国,CN,アナログ・パワー・センサー等,,200,稼働,2018,未確認,,,,,,,,
+SMIC,SMIC Shenzhen 12-inch,深圳市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,建設中,,確認済み,,,,,SMICは米蘭の装置規制下でも毎年1工場(12インチ月5万枚)を追加する方針(2025年),,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC Shenzhen Fab 15 (8-inch),深圳市,中華人民共和国,CN,ロジック・ファウンドリ,90,200,稼働,2014,確認済み,,,,,,,,
+SMIC,SMIC Tianjin Fab 7,天津市,中華人民共和国,CN,ロジック・ファウンドリ,90,200,稼働,2004,確認済み,,,,,,,,
+SMIC,SMIC Tianjin Xiqing 12-inch,天津市,中華人民共和国,CN,ロジック・ファウンドリ,28,300,建設中,,確認済み,,,,,SMICは米蘭の装置規制下でも毎年1工場(12インチ月5万枚)を追加する方針(2025年),,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+華虹,Hua Hong Fab 1 (Jinqiao),上海市,中華人民共和国,CN,アナログ・パワー・センサー等,95,200,稼働,,確認済み,,,,,,,,
+華虹,Hua Hong Fab 2 (Zhangjiang),上海市,中華人民共和国,CN,アナログ・パワー・センサー等,180,200,稼働,,確認済み,,,,,,,,
+華虹,Hua Hong Fab 3 (Zhangjiang),上海市,中華人民共和国,CN,アナログ・パワー・センサー等,90,200,稼働,,確認済み,,,,,,,,
+華虹,Hua Hong Wuxi Fab 7,無錫市,中華人民共和国,CN,アナログ・パワー・センサー等,55,300,稼働,2019,確認済み,,,,,,,,
+華虹,Hua Hong Wuxi Fab 9A/9B,無錫市,中華人民共和国,CN,アナログ・パワー・センサー等,55,300,稼働,2025,確認済み,,67億ドル(国家集積回路産業投資基金が出資),,月8.3万枚(2026年第3四半期に計画能力),第1期は2025年に完成。2026年にはさらに20億ドルで月5.5万枚の増設を決定,2023-01 発表; 2025 稼働・初出荷; 2026Q3 フル稼働,SCMP (2023-01) | TrendForce (2026),https://www.scmp.com/tech/tech-trends/article/3207368/hua-hong-semiconductor-gets-state-backing-us67-billion-wafer-fab-china-continues-its-pivot-mature | https://www.trendforce.com/news/?p=63603
+華虹,Huali Fab 5 (HLMC Zhangjiang),上海市,中華人民共和国,CN,アナログ・パワー・センサー等,40,300,稼働,2011,確認済み,,,,,,,,
+華虹,Huali Fab 6 (HLMC Kangqiao),上海市,中華人民共和国,CN,ロジック・ファウンドリ,22,300,稼働,2018,未確認,,,,,,,,
+YMTC,YMTC Wuhan Fab 1,武漢市,中華人民共和国,CN,メモリ,,300,稼働,2018,確認済み,,,,,,,,
+YMTC,YMTC Wuhan Fab 2,武漢市,中華人民共和国,CN,メモリ,,300,稼働,2022,未確認,,,,,,,,
+YMTC,YMTC Wuhan Fab 3,武漢市,中華人民共和国,CN,メモリ,,300,建設中,2026,確認済み,,,,2027年に月5万枚(報道),装置の半分以上を国産で調達。一部でDRAMも生産予定(報道),2025-09 発表; 2026Q4 稼働・初出荷; 2027 フル稼働,Reuters/Yahoo (2026) | Tom's Hardware,https://finance.yahoo.com/sectors/technology/articles/exclusive-chinese-chipmaker-ymtc-plans-061140556.html | https://www.tomshardware.com/tech-industry/semiconductors/ymtcs-third-wuhan-fab-clears-beijings-50-percent-domestic-tooling-threshold-as-two-more-are-planned
+YMTC,YMTC Wuhan additional fab A (Reuters 2026-04),武漢市,中華人民共和国,CN,メモリ,,300,計画,,未確認,,,,,,,,
+YMTC,YMTC Wuhan additional fab B (Reuters 2026-04),武漢市,中華人民共和国,CN,メモリ,,300,計画,,未確認,,,,,,,,
+CXMT,CXMT Beijing 12-inch DRAM fab,北京市,中華人民共和国,CN,メモリ,,300,稼働,,確認済み,,,,,,,,
+CXMT,CXMT HBM packaging Shanghai,上海市,中華人民共和国,CN,後工程,,,建設中,2026,確認済み,はい,24億ドル(親会社Innotron),,,,,Tom's Hardware,https://www.tomshardware.com/pc-components/dram/chinese-memory-maker-gets-dollar24-billion-to-build-hbm-for-ai-processors-shanghai-packaging-facility-to-open-in-2026
+CXMT,CXMT Hefei Fab 1,合肥市,中華人民共和国,CN,メモリ,19,300,稼働,2019,確認済み,,,,,,,,
+CXMT,CXMT Hefei new fab,合肥市,中華人民共和国,CN,メモリ,,300,計画,,確認済み,,,,,,,,
+CXMT,CXMT Shanghai DRAM fab,上海市,中華人民共和国,CN,メモリ,,300,建設中,2027,確認済み,,,,,合肥本社の2〜3倍の規模。2026年後半に装置搬入、2027年量産(日経報道),2026H2 装置搬入; 2027 量産,Tom's Hardware,https://www.tomshardware.com/pc-components/dram/chinas-cxmt-and-ymtc-to-expand-memory-output
+CXMT,CXMT second Beijing fab,北京市,中華人民共和国,CN,メモリ,,300,計画,,確認済み,,,,,,,,
+GlobalFoundries,Fab 1 Dresden,ドレスデン,ドイツ,DE,ロジック・ファウンドリ,22,300,稼働,1999,確認済み,,,,,,,,
+GlobalFoundries,Fab 1 Project SPRINT expansion,ドレスデン,ドイツ,DE,ロジック・ファウンドリ,22,300,建設中,2028,確認済み,,11億ユーロ,独政府・ザクセン州の支援(EU承認、約5.8億ドル相当),2028年末に年100万枚超,,2025-06 着工; 2025-10 発表; 2028Q4 フル稼働,GlobalFoundries (2025-10-28) | ENR (2025),https://investors.gf.com/news-releases/news-release-details/globalfoundries-plans-billion-euro-investment-to-expand-chip | https://www.enr.com/articles/62269-2025-global-review-semiconductor-chip-plants-poised-to-grow
+GlobalFoundries,Fab 2,シンガポール(ウッドランズ),シンガポール,SG,アナログ・パワー・センサー等,180,200,稼働,1995,確認済み,,,,,,,,
+GlobalFoundries,Fab 3/5,シンガポール(ウッドランズ),シンガポール,SG,アナログ・パワー・センサー等,110,200,稼働,1999,確認済み,,,,,,,,
+GlobalFoundries,Fab 7 (incl. Module 7H),シンガポール(ウッドランズ),シンガポール,SG,ロジック・ファウンドリ,40,300,稼働,2008,確認済み,,,,,,,,
+GlobalFoundries,Fab 8,マルタ(ニューヨーク州),アメリカ合衆国,US,ロジック・ファウンドリ,12,300,稼働,2012,確認済み,,,,,,,,
+GlobalFoundries,Fab 8 expansion + new fab (CHIPS),マルタ(ニューヨーク州),アメリカ合衆国,US,ロジック・ファウンドリ,,300,計画,2029,確認済み,,米国(NY・VT)で160億ドルの投資計画(2025年6月),CHIPS法: Fab 8.2に9.55億ドル,,,,GAO-26-107882 (2025-12) | Reuters/AOL (2025-06),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.aol.com/news/globalfoundries-boosts-investment-plans-16-123849975.html
+GlobalFoundries,Fab 9,バーリントン(バーモント州),アメリカ合衆国,US,アナログ・パワー・センサー等,90,200,稼働,1985,確認済み,,,CHIPS法: 1.25億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+GlobalFoundries,Malta advanced packaging and test center,マルタ(ニューヨーク州),アメリカ合衆国,US,後工程,,,計画,,確認済み,はい,,CHIPS法: Fab 8の車載・パッケージ近代化に4.95億ドル,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+UMC,Fab 12X (USC),アモイ,中華人民共和国,CN,ロジック・ファウンドリ,22,300,稼働,2016,確認済み,,,,,,,,
+UMC,Fab 8N (HJTC),蘇州,中華人民共和国,CN,ロジック・ファウンドリ,110,200,稼働,2003,確認済み,,,,,,,,
+UMC,Fab 12M (USJC),桑名(三重県),日本,JP,ロジック・ファウンドリ,40,300,稼働,2019,確認済み,,,,,,,,
+UMC,Fab 12i P1-P2,シンガポール(パシリス),シンガポール,SG,ロジック・ファウンドリ,40,300,稼働,2003,確認済み,,,,,,,,
+UMC,Fab 12i P3,シンガポール(パシリス),シンガポール,SG,ロジック・ファウンドリ,22,300,稼働,2025,確認済み,,,,,2025年4月に開所,2025-04 稼働・初出荷,Singapore EDB,https://www.edb.gov.sg/en/news-and-insights/insights/what-makes-singapore-a-prime-location-for-semiconductor-companies-driving-innovation
+UMC,Fab 12A,台南,台湾,TW,ロジック・ファウンドリ,14,300,稼働,2002,確認済み,,,,,,,,
+UMC,Fab 8A,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Fab 8C,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Fab 8D,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Fab 8E,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Fab 8F,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Fab 8S,新竹,台湾,TW,ロジック・ファウンドリ,110,200,稼働,,確認済み,,,,,,,,
+UMC,Wavetek (WTK),新竹,台湾,TW,アナログ・パワー・センサー等,150,,稼働,,確認済み,,,,,,,,
+PSMC,Nexchip Hefei (JV partner),合肥,中華人民共和国,CN,ロジック・ファウンドリ,55,300,稼働,2017,未確認,,,,,,,,
+PSMC,Tata-PSMC Dholera fab,ドレラ(グジャラート州),インド,IN,ロジック・ファウンドリ,28,300,建設中,2026,確認済み,,"9,100億ルピー(91,000クロール)",インド政府の半導体支援策で承認(2024年2月),月5万枚,28nm以上。2024年3月に起工、政府は当初2026年の初出荷を目標としていた,2024-02 発表; 2024-03 着工,PM India (2024-02) | Business Standard (2024-09),https://www.pmindia.gov.in/?p=16395971 | https://business-standard.com/companies/news/tata-electronics-to-build-two-semiconductor-manufacturing-fabs-in-gujarat-124091600811_1.html
+PSMC,Hsinchu 12-inch fab (P1/P2 unverified),新竹,台湾,TW,ロジック・ファウンドリ,,300,稼働,,未確認,,,,,,,,
+PSMC,Hsinchu 8-inch fabs (unverified count),新竹,台湾,TW,ロジック・ファウンドリ,,200,稼働,,未確認,,,,,,,,
+PSMC,Hsinchu P3 (12-inch),新竹,台湾,TW,ロジック・ファウンドリ,,300,稼働,,確認済み,,,,,,,,
+TI,CFAB,成都,中華人民共和国,CN,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+TI,TI Chengdu assembly/test,成都,中華人民共和国,CN,後工程,,,稼働,,未確認,,,,,,,,
+TI,FFAB,フライジング,ドイツ,DE,アナログ・パワー・センサー等,180,200,稼働,,確認済み,,,,,,,,
+TI,Aizu,会津若松,日本,JP,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+TI,Miho,美浦,日本,JP,アナログ・パワー・センサー等,250,200,稼働,,確認済み,,,,,,,,
+TI,TI Kuala Lumpur assembly/test,クアラルンプール,マレーシア,MY,後工程,,,稼働,,未確認,,,,,,,,
+TI,TI Melaka assembly/test,マラッカ,マレーシア,MY,後工程,,,稼働,,未確認,,,,,,,,
+TI,TI Clark assembly/test,クラーク,フィリピン,PH,後工程,,,稼働,,未確認,,,,,,,,
+TI,DFAB,ダラス,アメリカ合衆国,US,アナログ・パワー・センサー等,,200,稼働,1966,確認済み,,,,,,,,
+TI,DMOS5,ダラス,アメリカ合衆国,US,アナログ・パワー・センサー等,180,200,稼働,1984,確認済み,,,,,,,,
+TI,DMOS6,ダラス,アメリカ合衆国,US,アナログ・パワー・センサー等,45,300,稼働,2000,確認済み,,,,,,,,
+TI,LFAB1,リーハイ,アメリカ合衆国,US,アナログ・パワー・センサー等,45,300,稼働,2021,確認済み,,,,,,,,
+TI,LFAB2,リーハイ,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,建設中,,確認済み,,,CHIPS法: ユタ州リーハイに7億ドル,,,,GAO-26-107882 (2025-12) | Texas Instruments (2025-06-18),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+TI,MFAB,サウスポートランド,アメリカ合衆国,US,アナログ・パワー・センサー等,180,200,稼働,1997,確認済み,,,,,,,,
+TI,RFAB1,リチャードソン,アメリカ合衆国,US,アナログ・パワー・センサー等,180,300,稼働,2009,確認済み,,,,,,,,
+TI,RFAB2,リチャードソン,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,稼働,2022,確認済み,,,,,,,,
+TI,SFAB (old Sherman 150mm),シャーマン,アメリカ合衆国,US,アナログ・パワー・センサー等,,150,稼働,1965,確認済み,,,,,,,,
+TI,SM1,シャーマン,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,稼働,2025,確認済み,,シャーマンに最大4工場で400億ドル(米国7工場で600億ドル超),CHIPS法: 8.25億ドル(TI全体で最大16億ドル),,アナログ・組み込み向け300mm工場。着工から3年半で生産開始,2022-05 着工; 2025-12 稼働・初出荷,Texas Instruments (2025-12-17) | Texas Instruments (2025-06-18) | GAO-26-107882 (2025-12),https://www.ti.com/about-ti/newsroom/company-blog/the-future-starts-with-the-first-our-newest-300mm-wafer-fab-is-in-production.html | https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html | https://files.gao.gov/reports/GAO-26-107882/index.html
+TI,SM2,シャーマン,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,建設中,,確認済み,,,"CHIPS法: 7,500万ドル",,建屋の外装は完成(2025年6月時点),,Texas Instruments (2025-06-18) | GAO-26-107882 (2025-12),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html | https://files.gao.gov/reports/GAO-26-107882/index.html
+TI,SM3,シャーマン,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,計画,,確認済み,,,,,600億ドルの投資計画に含まれる(2025年6月発表),,Texas Instruments (2025-06-18),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+TI,SM4,シャーマン,アメリカ合衆国,US,アナログ・パワー・センサー等,,300,計画,,確認済み,,,,,600億ドルの投資計画に含まれる(2025年6月発表),,Texas Instruments (2025-06-18),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+STマイクロ,Shenzhen,深圳,中華人民共和国,CN,後工程,,,稼働,1996,確認済み,,,,,,,,
+STマイクロ,Crolles 200,クロル,フランス,FR,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+STマイクロ,Crolles 300,クロル,フランス,FR,アナログ・パワー・センサー等,28,300,稼働,2003,確認済み,,,,,,,,
+STマイクロ,Rousset 200,ルセ,フランス,FR,アナログ・パワー・センサー等,,200,稼働,2000,確認済み,,,,,,,,
+STマイクロ,Tours,トゥール,フランス,FR,アナログ・パワー・センサー等,,150,稼働,,確認済み,,,,,,,,
+STマイクロ,Agrate AG200,アグラーテ・ブリアンツァ,イタリア,IT,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+STマイクロ,Agrate AG300,アグラーテ・ブリアンツァ,イタリア,IT,アナログ・パワー・センサー等,,300,稼働,,確認済み,,,,,,,,
+STマイクロ,Catania 200mm,カターニア,イタリア,IT,アナログ・パワー・センサー等,,200,稼働,1997,確認済み,,,,,,,,
+STマイクロ,Catania SiC campus,カターニア,イタリア,IT,アナログ・パワー・センサー等,,200,建設中,2026,確認済み,,50億ユーロ,約20億ユーロ(伊政府、2024年5月EU承認),2033年に週1.5万枚,200mm SiCの基板から後工程まで1か所で行う統合工場,2024-05 発表; 2026 量産; 2033 フル稼働,Il Sole 24 Ore | The Register (2024-06),https://en.ilsole24ore.com/art/stm-green-light-eu-2-billion-aid-from-italy-catania-AGagG6K | https://www.theregister.com/2024/06/03/stmicro_chip_fab/
+STマイクロ,Bouskoura,ブスクラ,モロッコ,MA,後工程,,,稼働,1979,確認済み,,,,,,,,
+STマイクロ,Kirkop,キルコップ,マルタ,MT,後工程,,,稼働,1981,確認済み,,,,,,,,
+STマイクロ,Muar,ムアー,マレーシア,MY,後工程,,,稼働,1974,確認済み,,,,,,,,
+STマイクロ,Calamba,カランバ,フィリピン,PH,後工程,,,稼働,2008,確認済み,,,,,,,,
+STマイクロ,Norrkoping SiC,ノルシェーピン,スウェーデン,SE,アナログ・パワー・センサー等,,200,稼働,2021,確認済み,,,,,,,,
+STマイクロ,AMK8,アンモキオ,シンガポール,SG,アナログ・パワー・センサー等,,200,稼働,1995,確認済み,,,,,,,,
+STマイクロ,AMK9,アンモキオ,シンガポール,SG,アナログ・パワー・センサー等,,200,稼働,1984,確認済み,,,,,,,,
+STマイクロ,Toa Payoh assembly,トアパヨ,シンガポール,SG,後工程,,,稼働,1970,確認済み,,,,,,,,
+インフィニオン,Villach,フィラッハ,オーストリア,AT,アナログ・パワー・センサー等,,300,稼働,1970,確認済み,,,,,,,,
+インフィニオン,Wuxi,無錫,中華人民共和国,CN,後工程,,,稼働,,未確認,,,,,,,,
+インフィニオン,Dresden (existing),ドレスデン,ドイツ,DE,アナログ・パワー・センサー等,90,300,稼働,1994,確認済み,,,,,,,,
+インフィニオン,Dresden Smart Power Fab,ドレスデン,ドイツ,DE,アナログ・パワー・センサー等,,300,稼働,2026,確認済み,,約50億ユーロ,約10億ユーロ(独政府9.2億ユーロ+IPCEI),,パワー半導体。2026年7月に開所。EUチップス法の大型案件で最初の稼働,2026-07 稼働・初出荷,heise | The Next Web (2026),https://heise.de/-10378106 | https://thenextweb.com/news/infineon-dresden-chip-fab-eu-sovereignty-ai-power
+インフィニオン,Neubiberg,ノイビーベルク,ドイツ,DE,アナログ・パワー・センサー等,,200,稼働,,未確認,,,,,,,,
+インフィニオン,Regensburg,レーゲンスブルク,ドイツ,DE,アナログ・パワー・センサー等,,200,稼働,1959,確認済み,,,,,,,,
+インフィニオン,Warstein,ヴァルシュタイン,ドイツ,DE,アナログ・パワー・センサー等,,,稼働,,確認済み,,,,,,,,
+インフィニオン,Cegled,ツェグレード,ハンガリー,HU,後工程,,,稼働,,確認済み,,,,,,,,
+インフィニオン,Batam,バタム,インドネシア,ID,後工程,,,稼働,,未確認,,,,,,,,
+インフィニオン,Kulim 1,クリム,マレーシア,MY,アナログ・パワー・センサー等,,200,稼働,2006,確認済み,,,,,,,,
+インフィニオン,Kulim 2,クリム,マレーシア,MY,アナログ・パワー・センサー等,,300,稼働,2015,確認済み,,,,,,,,
+インフィニオン,Kulim 3 SiC,クリム,マレーシア,MY,アナログ・パワー・センサー等,,200,稼働,2025,確認済み,,,,,,,,
+インフィニオン,Melaka Batu Berendam,マラッカ,マレーシア,MY,後工程,,,稼働,,未確認,,,,,,,,
+インフィニオン,Singapore,シンガポール,シンガポール,SG,後工程,,,稼働,,確認済み,,,,,,,,
+インフィニオン,Austin Fab 25,オースティン,アメリカ合衆国,US,アナログ・パワー・センサー等,,200,稼働,1995,確認済み,,,,,,,,
+NXP,NXP Tianjin,天津,中華人民共和国,CN,後工程,,,稼働,,確認済み,,,,,,,,
+NXP,NXP Hamburg,ハンブルク,ドイツ,DE,アナログ・パワー・センサー等,,200,稼働,,未確認,,,,,,,,
+NXP,NXP Kuala Lumpur Petaling Jaya,クアラルンプール,マレーシア,MY,後工程,,,稼働,,確認済み,,,,,,,,
+NXP,NXP Nijmegen ICN8,ナイメーヘン,オランダ,NL,アナログ・パワー・センサー等,140,200,稼働,,確認済み,,,,,,,,
+NXP,NXP Cabuyao,カブヤオ,フィリピン,PH,後工程,,,稼働,,未確認,,,,,,,,
+NXP,SSMC (NXP-TSMC JV),シンガポール,シンガポール,SG,アナログ・パワー・センサー等,130,200,稼働,,確認済み,,,,,,,,
+NXP,VSMC (VisionPower NXP-Vanguard),シンガポール,シンガポール,SG,アナログ・パワー・センサー等,40,300,建設中,2027,確認済み,,78億ドル,,月4.4万枚(2029年フル稼働),130〜40nm。2026年9月に開所しリスク生産、2027年1〜3月に量産開始予定,2024-06 発表; 2026-09 稼働・初出荷; 2027Q1 量産; 2029 フル稼働,TechRepublic (2026-09),https://www.techrepublic.com/fr/article/news-singapore-vsmc-7-8-billion-semiconductor-fab-apac/
+NXP,NXP Bangkok,バンコク,タイ,TH,後工程,,,稼働,,確認済み,,,,,,,,
+NXP,NXP Kaohsiung ATKS,高雄,台湾,TW,後工程,,,稼働,,確認済み,,,,,,,,
+NXP,NXP ATMC Austin,オースティン,アメリカ合衆国,US,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+NXP,NXP Chandler,チャンドラー,アメリカ合衆国,US,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+NXP,NXP ECHO GaN Fab Chandler,チャンドラー,アメリカ合衆国,US,アナログ・パワー・センサー等,,150,稼働,,確認済み,,,,,,,,
+NXP,NXP Oak Hill Fab Austin,オースティン,アメリカ合衆国,US,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Kawashiri Factory,人吉市,日本,JP,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Kofu Factory,甲斐市,日本,JP,アナログ・パワー・センサー等,,300,稼働,2024,確認済み,,,,,,,,
+ルネサス,Renesas Naka Factory,ひたちなか市,日本,JP,アナログ・パワー・センサー等,40,300,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Nishiki,錦町,日本,JP,後工程,,,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Oita,大分市,日本,JP,後工程,,,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Saijo Factory,西条市,日本,JP,アナログ・パワー・センサー等,,200,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Shiga Factory,大津市,日本,JP,アナログ・パワー・センサー等,,,稼働,,未確認,,,,,,,,
+ルネサス,Renesas Takasaki Factory,高崎市,日本,JP,アナログ・パワー・センサー等,,,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Yonezawa,米沢市,日本,JP,後工程,,,稼働,,確認済み,,,,,,,,
+ルネサス,Renesas Malaysia back-end,クアラルンプール,マレーシア,MY,後工程,,,稼働,,未確認,,,,,,,,
+ルネサス,Renesas Palm Bay,パームベイ,アメリカ合衆国,US,アナログ・パワー・センサー等,,,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Wuxi,無錫,中華人民共和国,CN,後工程,,,稼働,,未確認,,,,,,,,
+ソニーSS,Sony Kagoshima TEC,霧島市,日本,JP,アナログ・パワー・センサー等,,,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Kumamoto Koshi new fab (Sony-TSMC JV plan),合志市,日本,JP,アナログ・パワー・センサー等,,300,建設中,2029,確認済み,,"1,800億円",最大600億円(2026年4月),月1万枚(300mm換算),"最先端イメージセンサー。2029年5月から供給予定。ソニーとTSMCのイメージセンサー合弁会社(7,470億円、2026年8月発表)に移管予定",2024-04 着工; 2029-05 量産,EE Times Japan (2026-04-17) | EE Times Japan (2026-08-12),https://eetimes.itmedia.co.jp/ee/articles/2604/17/news121.html | https://eetimes.itmedia.co.jp/ee/articles/2608/12/news054_2.html
+ソニーSS,Sony Kumamoto TEC,菊陽町,日本,JP,アナログ・パワー・センサー等,,300,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Nagasaki TEC Fab5,諫早市,日本,JP,アナログ・パワー・センサー等,,300,稼働,2021,確認済み,,,,,,,,
+ソニーSS,Sony Oita TEC,大分市,日本,JP,アナログ・パワー・センサー等,,300,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Shiroishi Zao TEC,白石市,日本,JP,後工程,,,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Yamagata TEC,鶴岡市,日本,JP,アナログ・パワー・センサー等,,,稼働,,確認済み,,,,,,,,
+ソニーSS,Sony Yasu TEC,野洲市,日本,JP,後工程,,,稼働,,未確認,,,,,,,,
+ソニーSS,Sony Thailand back-end,アユタヤ,タイ,TH,後工程,,,稼働,,未確認,,,,,,,,
+ラピダス,IIM (Chitose pilot line; mass production 2027),千歳市,日本,JP,ロジック・ファウンドリ,2,300,稼働,2025,確認済み,,,"研究開発支援1兆7千億円超(2025年時点)、2026年度分6,315億円。政府出資は累計6,500億円の計画",,"2nm。試作ラインは2025年から稼働、2027年度後半の量産開始を目指す。民間32社が1,676億円を出資",2022-11 発表; 2025-04 稼働・初出荷; FY2027H2 量産,ビジネス+IT (2026-04-13) | ビジネス+IT (2026-10-20) | 北海道新聞,https://www.sbbit.jp/article/cont1/184315 | https://www.sbbit.jp/article/cont1/187600 | https://www.hokkaido-np.co.jp/article/1256775/
+ラピダス,IIM-2 (planned 2nd fab),千歳市,日本,JP,ロジック・ファウンドリ,1.4,300,計画,2029,確認済み,,1.4nm開発などに3兆円以上が必要との見込み(報道),,,第1工場の隣に2027年度にも着工、早ければ2029年度に完成(報道),FY2027 着工; FY2029 建屋完成,北海道新聞 | 北海道新聞,https://www.hokkaido-np.co.jp/article/1243611/ | https://www.hokkaido-np.co.jp/article/1244308/
+ラピダス,RCS Rapidus Chiplet Solutions (Chitose),千歳市,日本,JP,後工程,,,稼働,2026,未確認,はい,,,,,,,
+ASE,K18B (楠梓),高雄市,台湾,TW,後工程,,,建設中,2028,確認済み,はい,176億台湾ドル,,,CoWoS、FOCoS、システム・イン・パッケージ(CoWoSやチップレット向けの銅ピラーバンプ、FC-BGAなど)。2025年10月起工、2028年第1四半期の完成予定,2025-10 着工; 2028Q1 建屋完成,ASE (2025-10-03),https://aseglobal.com/press-room/k18b-groundbreaking-ceremony
+ASE,K27 (大社),高雄市,台湾,TW,後工程,,,稼働,2023,確認済み,はい,,,,,,,
+ASE,K28 (大社),高雄市,台湾,TW,後工程,,,建設中,2026,確認済み,はい,,,,CoWoSのウエハー工程と最終テスト。K27と空中通路でつなぐ。宏璟建設と共同で建設。2024年10月起工、2026年第4四半期の完成予定,2024-06 発表; 2024-10 着工; 2026Q4 建屋完成,ASE (2024-10-09) | TrendForce (2024-06-21),https://ase.aseglobal.com/press-room/k28-groundbreaking-ceremony | https://www.trendforce.com/news/2024/06/21/news-ase-sets-up-new-facility-in-kaohsiung-for-advanced-packaging-targeting-completion-in-2026/
+ASE,SPIL 斗六工場 (雲林),雲林県斗六市,台湾,TW,後工程,,,建設中,2028,確認済み,はい,"約1,000億台湾ドル",,,SPILのCoWoS先端パッケージ工場(敷地6ヘクタール)。2026年8月11日起工、2028年に第1期稼働,2026-08 着工; 2028 稼働・初出荷,Taipei Times (2026-08-12) | TrendForce (2026-08-12),https://www.taipeitimes.com/News/biz/archives/2026/08/12/2003862320 | https://www.trendforce.com/news/2026/08/12/news-ases-spil-breaks-ground-on-nearly-twd-100b-plant-in-douliu-to-boost-cowos-capacity-operations-set-for-2028/
+ASE,SPIL 虎尾工場 (雲林),雲林県虎尾鎮,台湾,TW,後工程,,,稼働,2025,確認済み,はい,,,,ASEグループのSPIL(矽品)の先端パッケージ工場。2025年9月に第1期が開所,2025-09 稼働・初出荷,TrendForce (2026-08-12),https://www.trendforce.com/news/2026/08/12/news-ases-spil-breaks-ground-on-nearly-twd-100b-plant-in-douliu-to-boost-cowos-capacity-operations-set-for-2028/
+Amkor,Peoria 先端パッケージ拠点,米アリゾナ州ピオリア,アメリカ合衆国,US,後工程,,,建設中,2028,確認済み,はい,2期で約120億ドル(当初計画は20億ドル),CHIPS法: 最大約4億ドル(提案),第2期完成後のクリーンルームは100万平方フィート超,米国初の大規模な先端パッケージ受託工場。AppleとNVIDIAが主要顧客で、TSMCアリゾナとCoWoS・InFOで協業。第1期は2027年半ばに建屋完成、2028年初めに生産開始。第2期は2027年末〜2029年末に建設,2023 発表; 2025-10 着工; 2027-06 建屋完成; 2028Q1 稼働・初出荷,Amkor (Business Wire) | KTAR News | The Next Web,https://www.nasdaq.com/press-release/amkor-technology-breaks-ground-new-semiconductor-advanced-packaging-and-test-campus | https://ktar.com/arizona-business/amkor-peoria-double-investment | https://thenextweb.com/news/amkor-arizona-phase-2-advanced-packaging-12bn
+Amkor,Bac Ninh (ATV),バクニン省,ベトナム,VN,後工程,,,稼働,2023,確認済み,はい,2035年までに16億ドル,,,Amkor最大の先端パッケージ拠点。システム・イン・パッケージやHBMを含むメモリ。2023年10月開所,2023-10 稼働・初出荷,TrendForce (2026-04-20) | Amkor Vietnam,https://www.trendforce.com/news/2026/04/20/news-semiconductor-packaging-and-testing-capacity-race-intensifies-as-ase-samsung-and-amkor-announced-new-moves/ | https://amkor.com/vietnam

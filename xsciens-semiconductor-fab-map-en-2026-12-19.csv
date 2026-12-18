@@ -1,0 +1,264 @@
+﻿maker,site,city,country,country_code,type,process_node_nm,wafer_mm,status,start_year,verification,advanced_packaging_hbm,investment,subsidies_support,capacity,notes,timeline,sources,source_urls
+TSMC,Fab 10 (Shanghai Songjiang),"Songjiang, Shanghai",China,CN,Logic / foundry,150,200,Operating,2004,Confirmed,,,,,,,,
+TSMC,Fab 16 (Nanjing),"Pukou, Nanjing",China,CN,Logic / foundry,16,300,Operating,2018,Confirmed,,,,,,,,
+TSMC,ESMC (Dresden),"Dresden, Germany",Germany,DE,Logic / foundry,16,300,Under construction,2027,Confirmed,,"About €10B (TSMC 70%, Bosch, Infineon and NXP 10% each)","€5B (German aid approved by the EU, Aug 2024)","40,000 wafers/month by end-2029",Automotive and industrial chips; production targeted for end-2027,2023-08 Announced; 2024-08 Construction start; 2027Q4 Volume production; 2029Q4 Full capacity,heise (2024-08) | GTAI (2024-08-20),https://heise.de/-9841754 | https://www.gtai.de/en/meta/press/tsmc-breaks-ground-secures-subsidy-for-german-plant-1813224
+TSMC,JASM Fab 1 (Kumamoto),"Kikuyo, Kumamoto",Japan,JP,Logic / foundry,12,300,Operating,2024,Confirmed,,$8.6B,Up to ¥476B,"55,000 wafers/month (300mm)","22/28nm and 12/16nm; first shipment Dec 2024, mainly to Japanese customers",2021-11 Announced; 2024-12 Opening / first output,電波新聞 (2024-07-25),https://dempa-digital.com/article/577421
+TSMC,JASM Fab 2 (Kumamoto),"Kikuyo, Kumamoto",Japan,JP,Logic / foundry,6,300,Under construction,2027,Confirmed,,About $13.9B,Up to about ¥732B,,"6-7nm class. Main construction began Oct 2025, operation planned Dec 2027; mass production timing depends on the market",2024-02 Announced; 2025-10 Construction start; 2027-12 Opening / first output,時事通信/ビジネス+IT (2025-10-24) | 中央社 (2024-02-24),https://www.sbbit.jp/article/refers/173982 | https://www.cna.com.tw/news/afe/202402240135.aspx
+TSMC,Advanced Backend Fab 1 (Hsinchu),Hsinchu,Taiwan,TW,Back-end,,,Operating,2016,Confirmed,yes,,,,,,,
+TSMC,Advanced Backend Fab 2 (Tainan),Tainan,Taiwan,TW,Back-end,,,Operating,2019,Confirmed,yes,,,,,,,
+TSMC,Advanced Backend Fab 3 (Longtan),"Longtan, Taoyuan",Taiwan,TW,Back-end,,,Operating,2012,Confirmed,yes,,,,,,,
+TSMC,Advanced Backend Fab 5 (Taichung),Taichung,Taiwan,TW,Back-end,,,Operating,2022,Confirmed,yes,,,,,,,
+TSMC,Advanced Backend Fab 6 (Zhunan),"Zhunan, Miaoli",Taiwan,TW,Back-end,,,Operating,2022,Confirmed,yes,,,,,,,
+TSMC,Advanced Packaging 7 AP7 (Chiayi),"Taibao, Chiayi",Taiwan,TW,Back-end,,,Under construction,2026,Confirmed,yes,,,,"Opening ceremony Dec 2025; Phase 2 output in 2026, Phase 1 (WMCM for Apple) volume in 2027 (reported)",2025-12 Opening / first output; 2027 Volume production,TrendForce (2025-12-04),https://www.trendforce.com/news/2025/12/04/news-tsmc-speeds-advanced-packaging-ap7-targets-2026-output-arizona-p6-eyed-for-u-s-packaging-hub/
+TSMC,Advanced Packaging 8 AP8 (Tainan),Tainan,Taiwan,TW,Back-end,,,Operating,2023,Unverified,yes,,,,,,,
+TSMC,Fab 12 GigaFab (Hsinchu),Hsinchu,Taiwan,TW,Logic / foundry,16,300,Operating,2001,Confirmed,,,,,,,,
+TSMC,Fab 14 GigaFab (Tainan),Tainan,Taiwan,TW,Logic / foundry,16,300,Operating,2010,Confirmed,,,,,,,,
+TSMC,Fab 15 GigaFab (Taichung),Taichung,Taiwan,TW,Logic / foundry,7,300,Operating,2012,Confirmed,,,,,,,,
+TSMC,Fab 18 GigaFab (Tainan),Tainan,Taiwan,TW,Logic / foundry,3,300,Operating,2020,Confirmed,,,,,,,,
+TSMC,Fab 2 / Fab 5 (Hsinchu),Hsinchu,Taiwan,TW,Logic / foundry,500,200,Operating,1990,Confirmed,,,,,,,,
+TSMC,Fab 20 (Hsinchu Baoshan),"Baoshan, Hsinchu County",Taiwan,TW,Logic / foundry,2,300,Operating,2025,Confirmed,,,,,,,,
+TSMC,Fab 22 (Kaohsiung),Kaohsiung,Taiwan,TW,Logic / foundry,2,300,Operating,2025,Confirmed,,,,,,,,
+TSMC,Fab 25 (Taichung),Taichung,Taiwan,TW,Logic / foundry,1.4,300,Under construction,2028,Confirmed,,,,"50,000 wafers/month for the first plant (plan)","Main A14 (1.4nm) base: four plants planned, volume production targeted for 2H 2028",2025Q4 Construction start; 2028H2 Volume production,Taipei Times (2025-07-20) | TrendForce (2025-10-07),https://www.taipeitimes.com/News/front/archives/2025/07/20/2003840583 | https://www.trendforce.com/news/2025/10/07/news-tsmc-kaohsiung-fab-hits-2nm-trial-production-ahead-of-schedule-a14-reportedly-under-evaluation/
+TSMC,Fab 3 (Hsinchu),Hsinchu,Taiwan,TW,Logic / foundry,250,200,Operating,1995,Confirmed,,,,,,,,
+TSMC,Fab 6 (Tainan),Tainan,Taiwan,TW,Logic / foundry,180,200,Operating,2000,Confirmed,,,,,,,,
+TSMC,Fab 8 (Hsinchu),Hsinchu,Taiwan,TW,Logic / foundry,180,200,Operating,1998,Confirmed,,,,,,,,
+TSMC,Arizona Advanced Packaging (AP1),"Phoenix, Arizona",United States,US,Back-end,,,Under construction,2029,Confirmed,yes,,,,"Construction of the first TSMC advanced packaging plant in the US began in early 2026: SoIC and CoW first, CoWoS and 3D-IC capability before 2029. The final on-substrate step is to be outsourced to Amkor (reported)",2026Q1 Construction start; 2029 Opening / first output,TrendForce (2025-12-04) | AnySilicon (2026-12) | Silicon UK | TrendForce (2025-08-26),https://www.trendforce.com/news/2025/12/04/news-tsmc-speeds-advanced-packaging-ap7-targets-2026-output-arizona-p6-eyed-for-u-s-packaging-hub/ | https://anysilicon.com/news/tsmc-breaks-ground-on-fifth-arizona-fab-as-us-investment-reaches-265-billion/ | https://www.silicon.co.uk/workspace/components/tsmc-arizona-packaging-629579 | https://www.trendforce.com/news/2025/08/26/news-tsmc-reportedly-fast-tracks-u-s-packaging-plants-for-2h26-construction-2028-production/
+TSMC,Arizona Fab 21 Phase 1,"Phoenix, Arizona",United States,US,Logic / foundry,4,300,Operating,2024,Confirmed,,"$165B for the whole Arizona site (fabs, two advanced packaging plants and an R&D center)",CHIPS Act: $6.6B grants + $5B loans for three fabs; $2.9B (incl. loans) for Fab 1,,4nm. Reported to be making chips for Apple and NVIDIA Blackwell; matches the Phoenix leading-edge project certified complete under CHIPS in June 2025,2020-05 Announced; 2024Q4 Opening / first output,GAO-26-107882 (2025-12) | Focus Taiwan (2026-01-15) | TrendForce (2025-08-26),https://files.gao.gov/reports/GAO-26-107882/index.html | https://focustaiwan.tw/business/202601150025 | https://www.trendforce.com/news/2025/08/26/news-tsmc-reportedly-fast-tracks-u-s-packaging-plants-for-2h26-construction-2028-production/
+TSMC,Arizona Fab 21 Phase 2,"Phoenix, Arizona",United States,US,Logic / foundry,3,300,Under construction,2027,Confirmed,,,CHIPS Act: $6.4B (incl. loans),,"3nm. Building completed in 2025, tools moving in during 2026; volume production pulled forward to 2H 2027 (C.C. Wei, Jan 2026)",2022-12 Announced; 2025 Building complete; 2026 Tool move-in; 2027H2 Volume production,Focus Taiwan (2026-01-15) | AZ Big Media (2025-10) | GAO-26-107882 (2025-12),https://focustaiwan.tw/business/202601150025 | https://azbigmedia.com/business/tsmc-arizona-accelerates-production-timeline-as-earnings-soar/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+TSMC,Arizona Fab 21 Phase 3,"Phoenix, Arizona",United States,US,Logic / foundry,2,300,Under construction,2028,Confirmed,,,CHIPS Act: $2.2B (incl. loans),,"Planned for 2nm/A16. Construction began April 2025, tool installation to start in 2026; volume date not announced",2025-04 Construction start; 2026 Tool move-in,Focus Taiwan (2026-01-15) | AZ Big Media (2025-10) | GAO-26-107882 (2025-12),https://focustaiwan.tw/business/202601150025 | https://azbigmedia.com/business/tsmc-arizona-accelerates-production-timeline-as-earnings-soar/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+TSMC,Arizona Fab 21 Phase 4-6,"Phoenix, Arizona",United States,US,Logic / foundry,1.6,300,Planned,2030,Unverified,,,,,Permits for a fourth fab and an advanced packaging plant are being sought (Jan 2026),2025-03 Announced,Focus Taiwan (2026-01-15),https://focustaiwan.tw/business/202601150025
+TSMC,"WaferTech (Camas, Washington)","Camas, Washington",United States,US,Logic / foundry,180,200,Operating,1998,Confirmed,,,,,,,,
+Samsung,Suzhou Samsung Semiconductor,Suzhou,China,CN,Back-end,,,Operating,1995,Confirmed,,,,,,,,
+Samsung,Xi'an NAND packaging,Xi'an,China,CN,Back-end,,,Operating,2014,Confirmed,,,,,,,,
+Samsung,Xi'an X1 (NAND),Xi'an,China,CN,Memory,,300,Operating,2014,Confirmed,,,,,,,,
+Samsung,Xi'an X2 (NAND),Xi'an,China,CN,Memory,,300,Operating,2021,Confirmed,,,,,,,,
+Samsung,Cheonan Campus,Cheonan,South Korea,KR,Back-end,,,Operating,1990,Confirmed,yes,About KRW 10T to modernize HBM facilities (reported),,,"Back-end space, including a former LCD line, is being converted to HBM packaging; conventional memory modules are being outsourced (reported)",,TrendForce (2026-09-16) | Herald (2026-06-23),https://trendforce.com/news/2026/09/16/news-samsung-reportedly-shifts-cheonan-capacity-to-hbm-packaging-outsource-conventional-memory-modules | https://mbiz.heraldcorp.com/article/10785522
+Samsung,Giheung Line 6,Yongin,South Korea,KR,Memory,,200,Operating,1990,Confirmed,,,,,,,,
+Samsung,Giheung S1 Line,Yongin,South Korea,KR,Logic / foundry,28,300,Operating,2005,Confirmed,,,,,,,,
+Samsung,Hwaseong Line 13,Hwaseong,South Korea,KR,Memory,,300,Operating,2010,Unverified,,,,,,,,
+Samsung,Hwaseong Line 15 (EUV DRAM),Hwaseong,South Korea,KR,Memory,14,300,Operating,2020,Confirmed,,,,,,,,
+Samsung,Hwaseong Line 17,Hwaseong,South Korea,KR,Memory,,300,Operating,2011,Unverified,,,,,,,,
+Samsung,Hwaseong S3 Line,Hwaseong,South Korea,KR,Logic / foundry,3,300,Operating,2018,Confirmed,,,,,,,,
+Samsung,Hwaseong V1 Line (EUV),Hwaseong,South Korea,KR,Logic / foundry,7,300,Operating,2020,Confirmed,,,,,,,,
+Samsung,Onyang Campus,Asan,South Korea,KR,Back-end,,,Operating,1990,Confirmed,,,,,,,,
+Samsung,Onyang HBM packaging expansion,Asan,South Korea,KR,Back-end,,,Under construction,2028,Confirmed,yes,"KRW 46T (KRW 6T building + KRW 40T equipment, in phases)",,,"Dedicated HBM packaging fab with five lines for products including HBM4E. Groundbreaking Nov 12, 2026; operation targeted for June 2028, a year earlier than planned",2026-11 Construction start; 2028-06 Opening / first output,TrendForce (2026-11-12) | TechNode Global (2026-11-15),https://www.trendforce.com/news/?p=66554 | https://technode.global/2026/11/15/samsung-breaks-ground-hbm-packaging-plant/
+Samsung,Pyeongtaek P1,Pyeongtaek,South Korea,KR,Memory,,300,Operating,2017,Confirmed,,,,,,,,
+Samsung,Pyeongtaek P2 (foundry+NAND),Pyeongtaek,South Korea,KR,Logic / foundry,5,300,Operating,2020,Confirmed,,,,,,,,
+Samsung,Pyeongtaek P3,Pyeongtaek,South Korea,KR,Memory,,300,Operating,2022,Confirmed,,,,,,,,
+Samsung,Pyeongtaek P4,Pyeongtaek,South Korea,KR,Memory,12,300,Operating,2025,Confirmed,,,,,,,,
+Samsung,Pyeongtaek P5,Pyeongtaek,South Korea,KR,Memory,,300,Under construction,2028,Confirmed,,About KRW 60T (reported),,,Fab 1 and Fab 2 under construction for 2028 mass production,2028 Volume production,TrendForce | edaily (2026-08),https://www.trendforce.com/news/?p=48473 | https://en.edaily.co.kr/news/eda202608115754/
+Samsung,Austin S2 Line,Austin,United States,US,Logic / foundry,14,300,Operating,2007,Confirmed,,,CHIPS Act: $0.4B,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+Samsung,Taylor Fab,Taylor,United States,US,Logic / foundry,2,300,Under construction,2027,Confirmed,,$17B at the 2021 announcement; about $37B including Fab 2 (reported),"CHIPS Act: $2.25B Fab 1, $1.945B Fab 2, $0.105B R&D",,"2nm. $16.5B Tesla AI5/AI6 contract (July 2025). Tool move-in ceremony April 2026, operations by end-2026, volume production expected in 2027",2021-11 Announced; 2022 Construction start; 2026-04 Tool move-in; 2027 Volume production,GAO-26-107882 (2025-12) | TechPowerUp (2026-10-16) | Tom's Hardware,https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.techpowerup.com/353801/ | https://www.tomshardware.com/uk/tech-industry/samsungs-fab-roadmap-examined
+Samsung,Taylor Fab 2,Taylor,United States,US,Logic / foundry,,300,Under construction,2030,Confirmed,,,CHIPS Act: $1.945B,,"Reported groundbreaking Nov 2026; 1.5x the size of Fab 1, mass production targeted for 2030",2026-11 Construction start; 2030 Volume production,TechPowerUp (2026-10-16) | GAO-26-107882 (2025-12),https://www.techpowerup.com/353801/ | https://files.gao.gov/reports/GAO-26-107882/index.html
+Samsung,Hanoi/Thai Nguyen chip testing plant,Hanoi,Vietnam,VN,Back-end,,,Planned,2027,Unverified,,,,,,,,
+Intel,Chengdu (CD1/CD6),Chengdu,China,CN,Back-end,,,Operating,2005,Confirmed,,,,,,,,
+Intel,Costa Rica (CRAT),Heredia,Costa Rica,CR,Back-end,,,Operating,1997,Confirmed,,,,,,,,
+Intel,Fab 24,Leixlip,Ireland,IE,Logic / foundry,14,300,Operating,2006,Confirmed,,,,,,,,
+Intel,Fab 34,Leixlip,Ireland,IE,Logic / foundry,3,300,Operating,2023,Confirmed,,,,,,,,
+Intel,Fab 28,Kiryat Gat,Israel,IL,Logic / foundry,7,300,Operating,2008,Confirmed,,,,,,,,
+Intel,Fab 38,Kiryat Gat,Israel,IL,Logic / foundry,7,300,Planned,,Unverified,,,,,The $25B expansion has been paused since 2024; Israel cancelled a $425M grant in 2025 (reported),2023-06 Announced; 2024 Paused,TrendForce (2026-07-31) | Tom's Hardware,https://www.trendforce.com/news/?p=61817 | https://www.tomshardware.com/uk/tech-industry/semiconductors/intels-fab-roadmap-examined
+Intel,Kulim (KMDSDP/KM5),Kulim,Malaysia,MY,Back-end,,,Operating,2010,Confirmed,,,,,,,,
+Intel,Penang Pelican (Foveros/EMIB),Penang,Malaysia,MY,Back-end,,,Under construction,2026,Confirmed,yes,RM12B (about $2.9B) packaging plant; $7B pledged in 2021,,,Building 99% complete; phase 1 (EMIB/Foveros assembly and test) to start in 2026,2021-12 Announced; 2026 Opening / first output,CRN Asia (2026) | evertiq (2025-12),https://www.crnasia.com/news/2026/components-and-peripherals/intel-s-malaysian-packaging-complex-set-for-first-phase-oper | https://evertiq.com/news/2025-12-03-intel-to-invest-additional-208-million-in-malaysia
+Intel,D1D,Hillsboro,United States,US,Logic / foundry,4,300,Operating,2003,Confirmed,,,,,,,,
+Intel,D1X,Hillsboro,United States,US,Logic / foundry,2,300,Operating,2013,Confirmed,,,CHIPS Act: $1.86B for the Oregon site,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+Intel,Fab 11X (packaging),Rio Rancho,United States,US,Back-end,,,Operating,2021,Confirmed,yes,,,,,,,
+Intel,Fab 12,Chandler,United States,US,Logic / foundry,14,300,Operating,2006,Confirmed,,,,,,,,
+Intel,Fab 22,Chandler,United States,US,Logic / foundry,22,300,Operating,2002,Confirmed,,,,,,,,
+Intel,Fab 32,Chandler,United States,US,Logic / foundry,10,300,Operating,2007,Confirmed,,,,,,,,
+Intel,Fab 42,Chandler,United States,US,Logic / foundry,7,300,Operating,2020,Confirmed,,,CHIPS Act: $0.8B,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+Intel,Fab 52,Chandler,United States,US,Logic / foundry,2,300,Operating,2025,Confirmed,,,CHIPS Act: $1.85B. In August 2025 the $5.7 billion of unpaid CHIPS grants to Intel was converted into a 9.9% government equity stake.,,"Intel 18A, ramping since October 2025",2021-03 Announced; 2021-09 Construction start; 2025-10 Opening / first output,GAO-26-107882 (2025-12) | Tom's Hardware | Intel (2025-08-22),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.tomshardware.com/uk/tech-industry/semiconductors/intels-fab-roadmap-examined | https://www.intc.com/news-events/press-releases/detail/1748/intel-to-receive-8-9-billion-investment-from-u-s
+Intel,Fab 62,Chandler,United States,US,Logic / foundry,2,300,Under construction,2028,Confirmed,,,CHIPS Act: $1.29B (converted to equity in 2025),,,2021-03 Announced; 2021-09 Construction start,GAO-26-107882 (2025-12) | Intel (2025-08-22),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.intc.com/news-events/press-releases/detail/1748/intel-to-receive-8-9-billion-investment-from-u-s
+Intel,Fab 9 (Foveros),Rio Rancho,United States,US,Back-end,,,Operating,2024,Confirmed,yes,,"CHIPS Act: $0.5B for advanced packaging in Rio Rancho, NM",,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+Intel,Ohio One Fab 27,New Albany,United States,US,Logic / foundry,1.4,300,Under construction,2031,Confirmed,,$28B for the first two fabs; up to $100B envisioned in 2022,CHIPS Act: $1.5B. In August 2025 the $5.7 billion of unpaid CHIPS grants to Intel was converted into a 9.9% government equity stake.,,Delayed from a 2025 start. Fab 1 completes in 2030 and runs from 2030-31; Fab 2 around 2032,2022-01 Announced; 2022-09 Construction start; 2030 Building complete; 2031 Opening / first output,DCD (2025-02) | GAO-26-107882 (2025-12),https://www.datacenterdynamics.com/en/news/intel-further-delays-28bn-ohio-chip-fabs-by-half-a-decade | https://files.gao.gov/reports/GAO-26-107882/index.html
+Intel,Ho Chi Minh City (VNAT),Ho Chi Minh City,Vietnam,VN,Back-end,,,Operating,2010,Confirmed,,,,,,,,
+SK hynix,Chongqing,Chongqing,China,CN,Back-end,,,Operating,2008,Confirmed,,,,,,,,
+SK hynix,Dalian,Dalian,China,CN,Memory,,300,Operating,2020,Confirmed,,,,,,,,
+SK hynix,Wuxi,Wuxi,China,CN,Memory,10,300,Operating,2006,Confirmed,,,,,,,,
+SK hynix,Cheongju M11/M12/M15,Cheongju,South Korea,KR,Memory,,300,Operating,2018,Confirmed,,,,,,,,
+SK hynix,Cheongju M15X,Cheongju,South Korea,KR,Memory,12,300,Operating,2025,Confirmed,,,,,,,,
+SK hynix,Cheongju M17,Cheongju,South Korea,KR,Memory,,300,Planned,2029,Confirmed,,KRW 19.1T,,,"Construction from Feb 2027, first cleanroom Dec 2028, operations 1H 2029",2026-08 Announced; 2027-02 Construction start; 2028-12 First cleanroom; 2029H1 Volume production,TrendForce (2026-08-07) | edaily (2026-08),https://www.trendforce.com/news/?p=62301 | https://en.edaily.co.kr/news/eda202608115754/
+SK hynix,Cheongju P&T3,Cheongju,South Korea,KR,Back-end,,,Operating,,Confirmed,,,,,,,,
+SK hynix,Cheongju P&T7,Cheongju,South Korea,KR,Back-end,,,Under construction,2027,Confirmed,yes,KRW 19T,,,"Dedicated advanced packaging fab for HBM and other AI memory, linked to the M15X DRAM fab. Groundbreaking Apr 2026, building complete end-2027, wafer-level packaging ramps in 2028",2026-01 Announced; 2026-04 Construction start; 2027Q4 Building complete; 2028 Volume production,edaily (2026-08) | TrendForce (2026-04-22) | Korea Times (2026-01-13),https://en.edaily.co.kr/news/eda202608115754/ | https://www.trendforce.com/news/?p=56412 | https://www.koreatimes.co.kr/business/tech-science/20260113/sk-hynix-confirms-13-bil-packaging-fab-construction-in-cheongju
+SK hynix,Icheon M10/M14/M16,Icheon,South Korea,KR,Memory,12,300,Operating,1983,Confirmed,,,,,,,,
+SK hynix,Yongin Y1 cluster fab,Yongin,South Korea,KR,Memory,,300,Under construction,2027,Confirmed,,About KRW 31T for Fab 1 (about KRW 600T for four fabs),,,Construction began Feb 2025; first cleanroom in Feb 2027,2024-07 Announced; 2025-02 Construction start; 2027-02 First cleanroom,Korea JoongAng Daily | Korea Times (2025-02) | TrendForce (2026-08-07),https://www.koreajoongangdaily.com/business/sk-hynix-invests-151b-to-build-first-fab-plant-at-yongin-semiconductor-cluster/11961960 | https://koreatimes.co.kr/www/nation/2025/02/419_392925.html | https://www.trendforce.com/news/?p=62301
+SK hynix,Yongin Y2,Yongin,South Korea,KR,Memory,,300,Planned,2029,Confirmed,,KRW 35.2T,,,"Construction from July 2027, first cleanroom June 2029",2026-08 Announced; 2027-07 Construction start; 2029-06 First cleanroom,TrendForce (2026-08-07),https://www.trendforce.com/news/?p=62301
+SK hynix,West Lafayette HBM packaging,West Lafayette,United States,US,Back-end,,,Under construction,2029,Confirmed,yes,$3.87B announced; over $4B reported,CHIPS Act: $450M grant + $500M loan,,"First HBM advanced packaging plant in the US (2.5D). Groundbreaking Aug 2026, cleanroom by Oct 2028, HBM4E volume production from Q3 2029",2024-04 Announced; 2026-08 Construction start; 2028-10 First cleanroom; 2029Q3 Volume production,GAO-26-107882 (2025-12) | Korea Herald (2026-08) | The Next Web (2026-08-27),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.koreaherald.com/article/10854795 | https://thenextweb.com/news/sk-hynix-indiana-hbm-packaging-europe-lost-wroclaw-plant
+Micron,Xi'an,Xi'an,China,CN,Back-end,,,Operating,2005,Confirmed,,,,,,,,
+Micron,Sanand Gujarat ATMP,Sanand,India,IN,Back-end,,,Under construction,2025,Confirmed,,$2.75B in total,,,India's first semiconductor assembly and test plant,2023-06 Announced,Autocar Pro (2024-02),https://www.autocarpro.in/news/govt-approves-three-semiconductor-plants-investment-pegged-at-rs-126-lakh-crore-119404
+Micron,Hiroshima,Hiroshima,Japan,JP,Memory,,300,Operating,,Confirmed,,,,,,,,
+Micron,Micron Hiroshima new cleanroom (EUV DRAM/HBM),Hiroshima,Japan,JP,Memory,,300,Under construction,2028,Confirmed,yes,¥1.5T through FY2029,Up to ¥536B (METI),"40,000 wafers/month by 2030","1-gamma DRAM and HBM; groundbreaking July 2026, tools from 2H 2028",2026-07 Construction start; 2028H2 Tool move-in; 2030 Full capacity,EE Times Japan (2026-07-05) | ビジネス+IT (2026-07-05),https://eetimes.itmedia.co.jp/ee/articles/2607/06/news047.html | https://www.sbbit.jp/article/st/186009
+Micron,Muar Johor,Muar,Malaysia,MY,Back-end,,,Operating,,Confirmed,,,,,,,,
+Micron,Penang Batu Kawan,Penang,Malaysia,MY,Back-end,,,Operating,,Confirmed,,,,,,,,
+Micron,Penang Seberang Prai,Penang,Malaysia,MY,Back-end,,,Operating,,Confirmed,,,,,,,,
+Micron,Micron Singapore NAND fab (double-story),Singapore,Singapore,SG,Memory,,300,Under construction,,Confirmed,,About $24B over ten years,,,Singapore's first double-story wafer fab; groundbreaking Jan 2026,2026-01 Construction start,Singapore EDB,https://www.edb.gov.sg/en/news-and-insights/insights/what-makes-singapore-a-prime-location-for-semiconductor-companies-driving-innovation
+Micron,Singapore HBM packaging,Singapore,Singapore,SG,Memory,,,Under construction,2026,Confirmed,yes,$7B,,,"Singapore's first HBM advanced packaging plant; operations 2026, meaningful expansion from 2027",2025-01 Construction start; 2026 Opening / first output; 2027 Volume production,Singapore EDB,https://www.edb.gov.sg/en/about-edb/media-releases-publications/micron-breaks-ground-on-7billion-hbm-facility-in-singapore.html
+Micron,Singapore NAND fab,Singapore,Singapore,SG,Memory,,300,Operating,2011,Confirmed,,,,,,,,
+Micron,Advanced Assembly and Test Taiwan 2 (AATT2),Taichung,Taiwan,TW,Back-end,,,Operating,2026,Confirmed,yes,,,,"HBM advanced packaging and test. Construction began Sept 2025; opened Oct 15, 2026",2025-09 Construction start; 2026-10 Opening / first output,Taipei Times (2026-11-03) | TrendForce (2026-10-02),https://www.taipeitimes.com/News/taiwan/archives/2026/11/03/2003867093 | https://trendforce.com/news/2026/10/02/news-micron-taiwan-investment-tops-nt1-6t-as-four-site-expansion-accelerates-nanya-adds-pingtung-project
+Micron,Taichung (Houli/Taichung),Taichung,Taiwan,TW,Memory,,300,Operating,,Confirmed,,,,,,,,
+Micron,Tainan,Tainan,Taiwan,TW,Back-end,,,Operating,,Confirmed,,,,,,,,
+Micron,Taoyuan,Taoyuan,Taiwan,TW,Memory,,300,Operating,,Confirmed,,,,,,,,
+Micron,Tongluo Miaoli,Miaoli County,Taiwan,TW,Back-end,,,Operating,,Unverified,,,,,,,,
+Micron,Boise ID1 fab,Boise,United States,US,Memory,,300,Under construction,2027,Confirmed,,Over $250B across the US through 2035 (raised July 2026),CHIPS Act: $1.5B,,Leading-edge DRAM; first wafer output expected mid-2027,2022-09 Announced; 2023-10 Construction start; 2027 Volume production,Micron (2026-07-09) | GAO-26-107882 (2025-12) | Tom's Hardware,https://micron.gcs-web.com/node/50776 | https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.tomshardware.com/pc-components/dram/micron-details-new-u-s-fab-projects-idaho-fab-1-comes-online-in-2h-2027-new-york-fabs-come-later-hbm-assembly-in-the-u-s
+Micron,Boise ID2 fab,Boise,United States,US,Memory,,300,Planned,2028,Confirmed,,,CHIPS Act: $1.2B,,,,GAO-26-107882 (2025-12) | Micron (2026-07-09),https://files.gao.gov/reports/GAO-26-107882/index.html | https://micron.gcs-web.com/node/50776
+Micron,Clay NY fab,Clay,United States,US,Memory,,300,Under construction,2030,Confirmed,,"Up to four fabs for $100B, the largest private investment in New York history","CHIPS Act: $2.9B Fab 1, $0.5B Fab 2",,"About five years of permitting delays. Groundbreaking Jan 2026, first concrete July 2026. Fab 1 in 2030, Fab 2 in 2033",2022-10 Announced; 2026-01 Construction start; 2030 Volume production,Micron (2026-07-09) | TrendForce (2026-01-08) | GAO-26-107882 (2025-12),https://micron.gcs-web.com/node/50776 | https://www.trendforce.com/news/?p=51306 | https://files.gao.gov/reports/GAO-26-107882/index.html
+Micron,Manassas VA,Manassas,United States,US,Memory,,300,Operating,1997,Confirmed,,,CHIPS Act: $0.275B,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+Kioxia,Kitakami K1,Kitakami,Japan,JP,Memory,,300,Operating,2020,Confirmed,,,,,,,,
+Kioxia,Kitakami K2,Kitakami,Japan,JP,Memory,,300,Operating,2025,Confirmed,,About ¥720B (eligible investment at both sites),Up to about ¥243B for Yokkaichi and Kitakami (Feb 2024),,"Joint with Sandisk. 218-layer 8th-gen BiCS FLASH; started Sept 2025, full shipments 1H 2026",2024-07 Building complete; 2025-09 Opening / first output,キオクシア (2025-09-30) | EE Times Japan (2024-02-06),https://www.kioxia.com/ja-jp/about/news/2025/20250930-1.html | https://eetimes.itmedia.co.jp/ee/articles/2402/06/news172.html
+Kioxia,Kitakami K3,Kitakami,Japan,JP,Memory,,300,Planned,2029,Confirmed,,Part of about ¥5 trillion that Kioxia and Sandisk plan to invest in Japan through 2032 (K3 amount not disclosed),Assumes government support,,"Third Kitakami fab, south of K2, for BiCS FLASH 3D NAND. Land preparation began in August 2026; operation targeted during fiscal 2029",2026-08 Announced; FY2029 Opening / first output,Kioxia (2026-08-27) | Impress Watch (2026-08-28),https://www.kioxia.com/ja-jp/about/news/2026/20260827-2.html | https://www.watch.impress.co.jp/docs/news/2136440.html
+Kioxia,Yokkaichi Fab2-6,Yokkaichi,Japan,JP,Memory,,300,Operating,2000,Confirmed,,,,,,,,
+Kioxia,Yokkaichi Fab7,Yokkaichi,Japan,JP,Memory,,300,Operating,2022,Confirmed,,,,,,,,
+SMIC,Ningbo Semiconductor Intl (NSI) JV,Ningbo,China,CN,Analog / power / sensors,,200,Operating,2016,Unverified,,,,,,,,
+SMIC,SMIC Beijing B1 Mega Fab (Fab 4/6),Beijing,China,CN,Logic / foundry,55,300,Operating,2004,Confirmed,,,,,,,,
+SMIC,SMIC Beijing B2A,Beijing,China,CN,Logic / foundry,28,300,Operating,2014,Confirmed,,,,,,,,
+SMIC,SMIC Jingcheng Beijing (B3),Beijing,China,CN,Logic / foundry,28,300,Under construction,,Confirmed,,,,,"SMIC plans to add one fab (50,000 300mm wafers/month) per year despite US and Dutch tool curbs (2025)",,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC Lingang Fab,Shanghai,China,CN,Logic / foundry,28,300,Under construction,2021,Confirmed,,,,,"SMIC plans to add one fab (50,000 300mm wafers/month) per year despite US and Dutch tool curbs (2025)",,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC SN1 (SMSC) Shanghai,Shanghai,China,CN,Logic / foundry,14,300,Operating,2020,Confirmed,,,,,,,,
+SMIC,SMIC Shanghai S1 Mega Fab (S1A/B/C),Shanghai,China,CN,Logic / foundry,90,200,Operating,,Confirmed,,,,,,,,
+SMIC,SMIC Shanghai S2 (Fab 8),Shanghai,China,CN,Logic / foundry,28,300,Operating,,Confirmed,,,,,,,,
+SMIC,SMIC Shaoxing SMEC/United Nova,Shaoxing,China,CN,Analog / power / sensors,,200,Operating,2018,Unverified,,,,,,,,
+SMIC,SMIC Shenzhen 12-inch,Shenzhen,China,CN,Logic / foundry,28,300,Under construction,,Confirmed,,,,,"SMIC plans to add one fab (50,000 300mm wafers/month) per year despite US and Dutch tool curbs (2025)",,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+SMIC,SMIC Shenzhen Fab 15 (8-inch),Shenzhen,China,CN,Logic / foundry,90,200,Operating,2014,Confirmed,,,,,,,,
+SMIC,SMIC Tianjin Fab 7,Tianjin,China,CN,Logic / foundry,90,200,Operating,2004,Confirmed,,,,,,,,
+SMIC,SMIC Tianjin Xiqing 12-inch,Tianjin,China,CN,Logic / foundry,28,300,Under construction,,Confirmed,,,,,"SMIC plans to add one fab (50,000 300mm wafers/month) per year despite US and Dutch tool curbs (2025)",,DIGITIMES (2025-02),https://apps.digitimes.com/news/a20250217PD204.html
+Hua Hong,Hua Hong Fab 1 (Jinqiao),Shanghai,China,CN,Analog / power / sensors,95,200,Operating,,Confirmed,,,,,,,,
+Hua Hong,Hua Hong Fab 2 (Zhangjiang),Shanghai,China,CN,Analog / power / sensors,180,200,Operating,,Confirmed,,,,,,,,
+Hua Hong,Hua Hong Fab 3 (Zhangjiang),Shanghai,China,CN,Analog / power / sensors,90,200,Operating,,Confirmed,,,,,,,,
+Hua Hong,Hua Hong Wuxi Fab 7,Wuxi,China,CN,Analog / power / sensors,55,300,Operating,2019,Confirmed,,,,,,,,
+Hua Hong,Hua Hong Wuxi Fab 9A/9B,Wuxi,China,CN,Analog / power / sensors,55,300,Operating,2025,Confirmed,,"$6.7B (backed by the national ""Big Fund"")",,"83,000 wafers/month (planned capacity by 3Q 2026)","Phase 1 completed in 2025; another $2B for 55,000 wafers/month decided in 2026",2023-01 Announced; 2025 Opening / first output; 2026Q3 Full capacity,SCMP (2023-01) | TrendForce (2026),https://www.scmp.com/tech/tech-trends/article/3207368/hua-hong-semiconductor-gets-state-backing-us67-billion-wafer-fab-china-continues-its-pivot-mature | https://www.trendforce.com/news/?p=63603
+Hua Hong,Huali Fab 5 (HLMC Zhangjiang),Shanghai,China,CN,Analog / power / sensors,40,300,Operating,2011,Confirmed,,,,,,,,
+Hua Hong,Huali Fab 6 (HLMC Kangqiao),Shanghai,China,CN,Logic / foundry,22,300,Operating,2018,Unverified,,,,,,,,
+YMTC,YMTC Wuhan Fab 1,Wuhan,China,CN,Memory,,300,Operating,2018,Confirmed,,,,,,,,
+YMTC,YMTC Wuhan Fab 2,Wuhan,China,CN,Memory,,300,Operating,2022,Unverified,,,,,,,,
+YMTC,YMTC Wuhan Fab 3,Wuhan,China,CN,Memory,,300,Under construction,2026,Confirmed,,,,"50,000 wafers/month by 2027 (reported)",Over half of the tools sourced domestically; part of capacity for DRAM (reported),2025-09 Announced; 2026Q4 Opening / first output; 2027 Full capacity,Reuters/Yahoo (2026) | Tom's Hardware,https://finance.yahoo.com/sectors/technology/articles/exclusive-chinese-chipmaker-ymtc-plans-061140556.html | https://www.tomshardware.com/tech-industry/semiconductors/ymtcs-third-wuhan-fab-clears-beijings-50-percent-domestic-tooling-threshold-as-two-more-are-planned
+YMTC,YMTC Wuhan additional fab A (Reuters 2026-04),Wuhan,China,CN,Memory,,300,Planned,,Unverified,,,,,,,,
+YMTC,YMTC Wuhan additional fab B (Reuters 2026-04),Wuhan,China,CN,Memory,,300,Planned,,Unverified,,,,,,,,
+CXMT,CXMT Beijing 12-inch DRAM fab,Beijing,China,CN,Memory,,300,Operating,,Confirmed,,,,,,,,
+CXMT,CXMT HBM packaging Shanghai,Shanghai,China,CN,Back-end,,,Under construction,2026,Confirmed,yes,$2.4B (parent Innotron),,,,,Tom's Hardware,https://www.tomshardware.com/pc-components/dram/chinese-memory-maker-gets-dollar24-billion-to-build-hbm-for-ai-processors-shanghai-packaging-facility-to-open-in-2026
+CXMT,CXMT Hefei Fab 1,Hefei,China,CN,Memory,19,300,Operating,2019,Confirmed,,,,,,,,
+CXMT,CXMT Hefei new fab,Hefei,China,CN,Memory,,300,Planned,,Confirmed,,,,,,,,
+CXMT,CXMT Shanghai DRAM fab,Shanghai,China,CN,Memory,,300,Under construction,2027,Confirmed,,,,,"2-3x the size of the Hefei base; tools in 2H 2026, volume production 2027 (Nikkei)",2026H2 Tool move-in; 2027 Volume production,Tom's Hardware,https://www.tomshardware.com/pc-components/dram/chinas-cxmt-and-ymtc-to-expand-memory-output
+CXMT,CXMT second Beijing fab,Beijing,China,CN,Memory,,300,Planned,,Confirmed,,,,,,,,
+GlobalFoundries,Fab 1 Dresden,Dresden,Germany,DE,Logic / foundry,22,300,Operating,1999,Confirmed,,,,,,,,
+GlobalFoundries,Fab 1 Project SPRINT expansion,Dresden,Germany,DE,Logic / foundry,22,300,Under construction,2028,Confirmed,,€1.1B,German and Saxon aid approved by the EU (about $580M),Over 1 million wafers/year by end-2028,,2025-06 Construction start; 2025-10 Announced; 2028Q4 Full capacity,GlobalFoundries (2025-10-28) | ENR (2025),https://investors.gf.com/news-releases/news-release-details/globalfoundries-plans-billion-euro-investment-to-expand-chip | https://www.enr.com/articles/62269-2025-global-review-semiconductor-chip-plants-poised-to-grow
+GlobalFoundries,Fab 2,Singapore (Woodlands),Singapore,SG,Analog / power / sensors,180,200,Operating,1995,Confirmed,,,,,,,,
+GlobalFoundries,Fab 3/5,Singapore (Woodlands),Singapore,SG,Analog / power / sensors,110,200,Operating,1999,Confirmed,,,,,,,,
+GlobalFoundries,Fab 7 (incl. Module 7H),Singapore (Woodlands),Singapore,SG,Logic / foundry,40,300,Operating,2008,Confirmed,,,,,,,,
+GlobalFoundries,Fab 8,"Malta, New York",United States,US,Logic / foundry,12,300,Operating,2012,Confirmed,,,,,,,,
+GlobalFoundries,Fab 8 expansion + new fab (CHIPS),"Malta, New York",United States,US,Logic / foundry,,300,Planned,2029,Confirmed,,$16B US plan for New York and Vermont (June 2025),CHIPS Act: $955M for Fab 8.2,,,,GAO-26-107882 (2025-12) | Reuters/AOL (2025-06),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.aol.com/news/globalfoundries-boosts-investment-plans-16-123849975.html
+GlobalFoundries,Fab 9,"Burlington, Vermont",United States,US,Analog / power / sensors,90,200,Operating,1985,Confirmed,,,CHIPS Act: $125M,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+GlobalFoundries,Malta advanced packaging and test center,"Malta, New York",United States,US,Back-end,,,Planned,,Confirmed,yes,,CHIPS Act: $495M for Fab 8 automotive/packaging modernization,,,,GAO-26-107882 (2025-12),https://files.gao.gov/reports/GAO-26-107882/index.html
+UMC,Fab 12X (USC),Xiamen,China,CN,Logic / foundry,22,300,Operating,2016,Confirmed,,,,,,,,
+UMC,Fab 8N (HJTC),Suzhou,China,CN,Logic / foundry,110,200,Operating,2003,Confirmed,,,,,,,,
+UMC,Fab 12M (USJC),Kuwana (Mie),Japan,JP,Logic / foundry,40,300,Operating,2019,Confirmed,,,,,,,,
+UMC,Fab 12i P1-P2,Singapore (Pasir Ris),Singapore,SG,Logic / foundry,40,300,Operating,2003,Confirmed,,,,,,,,
+UMC,Fab 12i P3,Singapore (Pasir Ris),Singapore,SG,Logic / foundry,22,300,Operating,2025,Confirmed,,,,,Opened April 2025,2025-04 Opening / first output,Singapore EDB,https://www.edb.gov.sg/en/news-and-insights/insights/what-makes-singapore-a-prime-location-for-semiconductor-companies-driving-innovation
+UMC,Fab 12A,Tainan,Taiwan,TW,Logic / foundry,14,300,Operating,2002,Confirmed,,,,,,,,
+UMC,Fab 8A,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Fab 8C,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Fab 8D,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Fab 8E,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Fab 8F,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Fab 8S,Hsinchu,Taiwan,TW,Logic / foundry,110,200,Operating,,Confirmed,,,,,,,,
+UMC,Wavetek (WTK),Hsinchu,Taiwan,TW,Analog / power / sensors,150,,Operating,,Confirmed,,,,,,,,
+PSMC,Nexchip Hefei (JV partner),Hefei,China,CN,Logic / foundry,55,300,Operating,2017,Unverified,,,,,,,,
+PSMC,Tata-PSMC Dholera fab,Dholera (Gujarat),India,IN,Logic / foundry,28,300,Under construction,2026,Confirmed,,"INR 910B (Rs 91,000 crore)",Approved under India's semiconductor programme (Feb 2024),"50,000 wafers/month",28nm and above. Foundation stone March 2024; the government initially targeted first chips in 2026,2024-02 Announced; 2024-03 Construction start,PM India (2024-02) | Business Standard (2024-09),https://www.pmindia.gov.in/?p=16395971 | https://business-standard.com/companies/news/tata-electronics-to-build-two-semiconductor-manufacturing-fabs-in-gujarat-124091600811_1.html
+PSMC,Hsinchu 12-inch fab (P1/P2 unverified),Hsinchu,Taiwan,TW,Logic / foundry,,300,Operating,,Unverified,,,,,,,,
+PSMC,Hsinchu 8-inch fabs (unverified count),Hsinchu,Taiwan,TW,Logic / foundry,,200,Operating,,Unverified,,,,,,,,
+PSMC,Hsinchu P3 (12-inch),Hsinchu,Taiwan,TW,Logic / foundry,,300,Operating,,Confirmed,,,,,,,,
+TI,CFAB,Chengdu,China,CN,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+TI,TI Chengdu assembly/test,Chengdu,China,CN,Back-end,,,Operating,,Unverified,,,,,,,,
+TI,FFAB,Freising,Germany,DE,Analog / power / sensors,180,200,Operating,,Confirmed,,,,,,,,
+TI,Aizu,Aizuwakamatsu,Japan,JP,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+TI,Miho,Miho,Japan,JP,Analog / power / sensors,250,200,Operating,,Confirmed,,,,,,,,
+TI,TI Kuala Lumpur assembly/test,Kuala Lumpur,Malaysia,MY,Back-end,,,Operating,,Unverified,,,,,,,,
+TI,TI Melaka assembly/test,Melaka,Malaysia,MY,Back-end,,,Operating,,Unverified,,,,,,,,
+TI,TI Clark assembly/test,Clark,Philippines,PH,Back-end,,,Operating,,Unverified,,,,,,,,
+TI,DFAB,Dallas,United States,US,Analog / power / sensors,,200,Operating,1966,Confirmed,,,,,,,,
+TI,DMOS5,Dallas,United States,US,Analog / power / sensors,180,200,Operating,1984,Confirmed,,,,,,,,
+TI,DMOS6,Dallas,United States,US,Analog / power / sensors,45,300,Operating,2000,Confirmed,,,,,,,,
+TI,LFAB1,Lehi,United States,US,Analog / power / sensors,45,300,Operating,2021,Confirmed,,,,,,,,
+TI,LFAB2,Lehi,United States,US,Analog / power / sensors,,300,Under construction,,Confirmed,,,"CHIPS Act: $0.7B for Lehi, Utah",,,,GAO-26-107882 (2025-12) | Texas Instruments (2025-06-18),https://files.gao.gov/reports/GAO-26-107882/index.html | https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+TI,MFAB,South Portland,United States,US,Analog / power / sensors,180,200,Operating,1997,Confirmed,,,,,,,,
+TI,RFAB1,Richardson,United States,US,Analog / power / sensors,180,300,Operating,2009,Confirmed,,,,,,,,
+TI,RFAB2,Richardson,United States,US,Analog / power / sensors,,300,Operating,2022,Confirmed,,,,,,,,
+TI,SFAB (old Sherman 150mm),Sherman,United States,US,Analog / power / sensors,,150,Operating,1965,Confirmed,,,,,,,,
+TI,SM1,Sherman,United States,US,Analog / power / sensors,,300,Operating,2025,Confirmed,,Up to $40B for four fabs in Sherman (over $60B for seven US fabs),CHIPS Act: $825M (up to $1.6B for TI overall),,"300mm analog/embedded fab, in production 3.5 years after groundbreaking",2022-05 Construction start; 2025-12 Opening / first output,Texas Instruments (2025-12-17) | Texas Instruments (2025-06-18) | GAO-26-107882 (2025-12),https://www.ti.com/about-ti/newsroom/company-blog/the-future-starts-with-the-first-our-newest-300mm-wafer-fab-is-in-production.html | https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html | https://files.gao.gov/reports/GAO-26-107882/index.html
+TI,SM2,Sherman,United States,US,Analog / power / sensors,,300,Under construction,,Confirmed,,,CHIPS Act: $75M,,Exterior shell complete as of June 2025,,Texas Instruments (2025-06-18) | GAO-26-107882 (2025-12),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html | https://files.gao.gov/reports/GAO-26-107882/index.html
+TI,SM3,Sherman,United States,US,Analog / power / sensors,,300,Planned,,Confirmed,,,,,Part of the $60B plan announced June 2025,,Texas Instruments (2025-06-18),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+TI,SM4,Sherman,United States,US,Analog / power / sensors,,300,Planned,,Confirmed,,,,,Part of the $60B plan announced June 2025,,Texas Instruments (2025-06-18),https://www.ti.com/about-ti/newsroom/news-releases/2025/texas-instruments-plans-to-invest-more-than--60-billion-to-manufacture-billions-of-foundational-semiconductors-in-the-us.html
+STMicro,Shenzhen,Shenzhen,China,CN,Back-end,,,Operating,1996,Confirmed,,,,,,,,
+STMicro,Crolles 200,Crolles,France,FR,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+STMicro,Crolles 300,Crolles,France,FR,Analog / power / sensors,28,300,Operating,2003,Confirmed,,,,,,,,
+STMicro,Rousset 200,Rousset,France,FR,Analog / power / sensors,,200,Operating,2000,Confirmed,,,,,,,,
+STMicro,Tours,Tours,France,FR,Analog / power / sensors,,150,Operating,,Confirmed,,,,,,,,
+STMicro,Agrate AG200,Agrate Brianza,Italy,IT,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+STMicro,Agrate AG300,Agrate Brianza,Italy,IT,Analog / power / sensors,,300,Operating,,Confirmed,,,,,,,,
+STMicro,Catania 200mm,Catania,Italy,IT,Analog / power / sensors,,200,Operating,1997,Confirmed,,,,,,,,
+STMicro,Catania SiC campus,Catania,Italy,IT,Analog / power / sensors,,200,Under construction,2026,Confirmed,,€5B,About €2B (Italian aid approved May 2024),"15,000 wafers/week by 2033",Fully integrated 200mm SiC campus from substrate to packaging,2024-05 Announced; 2026 Volume production; 2033 Full capacity,Il Sole 24 Ore | The Register (2024-06),https://en.ilsole24ore.com/art/stm-green-light-eu-2-billion-aid-from-italy-catania-AGagG6K | https://www.theregister.com/2024/06/03/stmicro_chip_fab/
+STMicro,Bouskoura,Bouskoura,Morocco,MA,Back-end,,,Operating,1979,Confirmed,,,,,,,,
+STMicro,Kirkop,Kirkop,Malta,MT,Back-end,,,Operating,1981,Confirmed,,,,,,,,
+STMicro,Muar,Muar,Malaysia,MY,Back-end,,,Operating,1974,Confirmed,,,,,,,,
+STMicro,Calamba,Calamba,Philippines,PH,Back-end,,,Operating,2008,Confirmed,,,,,,,,
+STMicro,Norrkoping SiC,Norrköping,Sweden,SE,Analog / power / sensors,,200,Operating,2021,Confirmed,,,,,,,,
+STMicro,AMK8,Ang Mo Kio,Singapore,SG,Analog / power / sensors,,200,Operating,1995,Confirmed,,,,,,,,
+STMicro,AMK9,Ang Mo Kio,Singapore,SG,Analog / power / sensors,,200,Operating,1984,Confirmed,,,,,,,,
+STMicro,Toa Payoh assembly,Toa Payoh,Singapore,SG,Back-end,,,Operating,1970,Confirmed,,,,,,,,
+Infineon,Villach,Villach,Austria,AT,Analog / power / sensors,,300,Operating,1970,Confirmed,,,,,,,,
+Infineon,Wuxi,Wuxi,China,CN,Back-end,,,Operating,,Unverified,,,,,,,,
+Infineon,Dresden (existing),Dresden,Germany,DE,Analog / power / sensors,90,300,Operating,1994,Confirmed,,,,,,,,
+Infineon,Dresden Smart Power Fab,Dresden,Germany,DE,Analog / power / sensors,,300,Operating,2026,Confirmed,,About €5B,About €1B (€920M German aid + IPCEI),,"Power semiconductors; opened July 2026, the first large EU Chips Act project to start",2026-07 Opening / first output,heise | The Next Web (2026),https://heise.de/-10378106 | https://thenextweb.com/news/infineon-dresden-chip-fab-eu-sovereignty-ai-power
+Infineon,Neubiberg,Neubiberg,Germany,DE,Analog / power / sensors,,200,Operating,,Unverified,,,,,,,,
+Infineon,Regensburg,Regensburg,Germany,DE,Analog / power / sensors,,200,Operating,1959,Confirmed,,,,,,,,
+Infineon,Warstein,Warstein,Germany,DE,Analog / power / sensors,,,Operating,,Confirmed,,,,,,,,
+Infineon,Cegled,Cegléd,Hungary,HU,Back-end,,,Operating,,Confirmed,,,,,,,,
+Infineon,Batam,Batam,Indonesia,ID,Back-end,,,Operating,,Unverified,,,,,,,,
+Infineon,Kulim 1,Kulim,Malaysia,MY,Analog / power / sensors,,200,Operating,2006,Confirmed,,,,,,,,
+Infineon,Kulim 2,Kulim,Malaysia,MY,Analog / power / sensors,,300,Operating,2015,Confirmed,,,,,,,,
+Infineon,Kulim 3 SiC,Kulim,Malaysia,MY,Analog / power / sensors,,200,Operating,2025,Confirmed,,,,,,,,
+Infineon,Melaka Batu Berendam,Melaka,Malaysia,MY,Back-end,,,Operating,,Unverified,,,,,,,,
+Infineon,Singapore,Singapore,Singapore,SG,Back-end,,,Operating,,Confirmed,,,,,,,,
+Infineon,Austin Fab 25,Austin,United States,US,Analog / power / sensors,,200,Operating,1995,Confirmed,,,,,,,,
+NXP,NXP Tianjin,Tianjin,China,CN,Back-end,,,Operating,,Confirmed,,,,,,,,
+NXP,NXP Hamburg,Hamburg,Germany,DE,Analog / power / sensors,,200,Operating,,Unverified,,,,,,,,
+NXP,NXP Kuala Lumpur Petaling Jaya,Kuala Lumpur,Malaysia,MY,Back-end,,,Operating,,Confirmed,,,,,,,,
+NXP,NXP Nijmegen ICN8,Nijmegen,Netherlands,NL,Analog / power / sensors,140,200,Operating,,Confirmed,,,,,,,,
+NXP,NXP Cabuyao,Cabuyao,Philippines,PH,Back-end,,,Operating,,Unverified,,,,,,,,
+NXP,SSMC (NXP-TSMC JV),Singapore,Singapore,SG,Analog / power / sensors,130,200,Operating,,Confirmed,,,,,,,,
+NXP,VSMC (VisionPower NXP-Vanguard),Singapore,Singapore,SG,Analog / power / sensors,40,300,Under construction,2027,Confirmed,,$7.8B,,"44,000 wafers/month at full capacity (2029)","130-40nm; opened with risk production in Sept 2026, volume production in Q1 2027",2024-06 Announced; 2026-09 Opening / first output; 2027Q1 Volume production; 2029 Full capacity,TechRepublic (2026-09),https://www.techrepublic.com/fr/article/news-singapore-vsmc-7-8-billion-semiconductor-fab-apac/
+NXP,NXP Bangkok,Bangkok,Thailand,TH,Back-end,,,Operating,,Confirmed,,,,,,,,
+NXP,NXP Kaohsiung ATKS,Kaohsiung,Taiwan,TW,Back-end,,,Operating,,Confirmed,,,,,,,,
+NXP,NXP ATMC Austin,Austin,United States,US,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+NXP,NXP Chandler,Chandler,United States,US,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+NXP,NXP ECHO GaN Fab Chandler,Chandler,United States,US,Analog / power / sensors,,150,Operating,,Confirmed,,,,,,,,
+NXP,NXP Oak Hill Fab Austin,Austin,United States,US,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Kawashiri Factory,Hitoyoshi,Japan,JP,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Kofu Factory,Kai,Japan,JP,Analog / power / sensors,,300,Operating,2024,Confirmed,,,,,,,,
+Renesas,Renesas Naka Factory,Hitachinaka,Japan,JP,Analog / power / sensors,40,300,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Nishiki,Nishiki,Japan,JP,Back-end,,,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Oita,Oita,Japan,JP,Back-end,,,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Saijo Factory,Saijo,Japan,JP,Analog / power / sensors,,200,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Shiga Factory,Otsu,Japan,JP,Analog / power / sensors,,,Operating,,Unverified,,,,,,,,
+Renesas,Renesas Takasaki Factory,Takasaki,Japan,JP,Analog / power / sensors,,,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Yonezawa,Yonezawa,Japan,JP,Back-end,,,Operating,,Confirmed,,,,,,,,
+Renesas,Renesas Malaysia back-end,Kuala Lumpur,Malaysia,MY,Back-end,,,Operating,,Unverified,,,,,,,,
+Renesas,Renesas Palm Bay,Palm Bay,United States,US,Analog / power / sensors,,,Operating,,Confirmed,,,,,,,,
+Sony,Sony Wuxi,Wuxi,China,CN,Back-end,,,Operating,,Unverified,,,,,,,,
+Sony,Sony Kagoshima TEC,Kirishima,Japan,JP,Analog / power / sensors,,,Operating,,Confirmed,,,,,,,,
+Sony,Sony Kumamoto Koshi new fab (Sony-TSMC JV plan),Koshi,Japan,JP,Analog / power / sensors,,300,Under construction,2029,Confirmed,,¥180B,Up to ¥60B (Apr 2026),"10,000 wafers/month (300mm)","Advanced image sensors; supply from May 2029. To be transferred to the Sony-TSMC image sensor JV (¥747B, announced Aug 2026)",2024-04 Construction start; 2029-05 Volume production,EE Times Japan (2026-04-17) | EE Times Japan (2026-08-12),https://eetimes.itmedia.co.jp/ee/articles/2604/17/news121.html | https://eetimes.itmedia.co.jp/ee/articles/2608/12/news054_2.html
+Sony,Sony Kumamoto TEC,Kikuyo,Japan,JP,Analog / power / sensors,,300,Operating,,Confirmed,,,,,,,,
+Sony,Sony Nagasaki TEC Fab5,Isahaya,Japan,JP,Analog / power / sensors,,300,Operating,2021,Confirmed,,,,,,,,
+Sony,Sony Oita TEC,Oita,Japan,JP,Analog / power / sensors,,300,Operating,,Confirmed,,,,,,,,
+Sony,Sony Shiroishi Zao TEC,Shiroishi,Japan,JP,Back-end,,,Operating,,Confirmed,,,,,,,,
+Sony,Sony Yamagata TEC,Tsuruoka,Japan,JP,Analog / power / sensors,,,Operating,,Confirmed,,,,,,,,
+Sony,Sony Yasu TEC,Yasu,Japan,JP,Back-end,,,Operating,,Unverified,,,,,,,,
+Sony,Sony Thailand back-end,Ayutthaya,Thailand,TH,Back-end,,,Operating,,Unverified,,,,,,,,
+Rapidus,IIM (Chitose pilot line; mass production 2027),Chitose,Japan,JP,Logic / foundry,2,300,Operating,2025,Confirmed,,,Over ¥1.7T in R&D support (as of 2025) plus ¥631.5B for FY2026; government equity planned to total ¥650B,,2nm. Pilot line running since 2025; mass production targeted for 2H FY2027. 32 companies invested ¥167.6B,2022-11 Announced; 2025-04 Opening / first output; FY2027H2 Volume production,ビジネス+IT (2026-04-13) | ビジネス+IT (2026-10-20) | 北海道新聞,https://www.sbbit.jp/article/cont1/184315 | https://www.sbbit.jp/article/cont1/187600 | https://www.hokkaido-np.co.jp/article/1256775/
+Rapidus,IIM-2 (planned 2nd fab),Chitose,Japan,JP,Logic / foundry,1.4,300,Planned,2029,Confirmed,,Over ¥3T reportedly needed for 1.4nm development,,,"Construction could start in FY2027 next to IIM-1, completing as early as FY2029 (reported)",FY2027 Construction start; FY2029 Building complete,北海道新聞 | 北海道新聞,https://www.hokkaido-np.co.jp/article/1243611/ | https://www.hokkaido-np.co.jp/article/1244308/
+Rapidus,RCS Rapidus Chiplet Solutions (Chitose),Chitose,Japan,JP,Back-end,,,Operating,2026,Unverified,yes,,,,,,,
+ASE,K18B (Nanzi),Kaohsiung,Taiwan,TW,Back-end,,,Under construction,2028,Confirmed,yes,NT$17.6B,,,"CoWoS, FOCoS and system-in-package, including copper pillar bumping and FC-BGA for CoWoS and chiplets. Groundbreaking Oct 2025, completion targeted for Q1 2028",2025-10 Construction start; 2028Q1 Building complete,ASE (2025-10-03),https://aseglobal.com/press-room/k18b-groundbreaking-ceremony
+ASE,K27 (Dashe),Kaohsiung,Taiwan,TW,Back-end,,,Operating,2023,Confirmed,yes,,,,,,,
+ASE,K28 (Dashe),Kaohsiung,Taiwan,TW,Back-end,,,Under construction,2026,Confirmed,yes,,,,"CoWoS wafer processing and final test, linked to K27 by a skybridge; built with Hung Ching. Groundbreaking Oct 2024, completion targeted for Q4 2026",2024-06 Announced; 2024-10 Construction start; 2026Q4 Building complete,ASE (2024-10-09) | TrendForce (2024-06-21),https://ase.aseglobal.com/press-room/k28-groundbreaking-ceremony | https://www.trendforce.com/news/2024/06/21/news-ase-sets-up-new-facility-in-kaohsiung-for-advanced-packaging-targeting-completion-in-2026/
+ASE,SPIL Douliu (Yunlin),"Douliu, Yunlin",Taiwan,TW,Back-end,,,Under construction,2028,Confirmed,yes,About NT$100B,,,"SPIL CoWoS advanced packaging plant on a 6-hectare site. Groundbreaking Aug 11, 2026; first-phase operations in 2028",2026-08 Construction start; 2028 Opening / first output,Taipei Times (2026-08-12) | TrendForce (2026-08-12),https://www.taipeitimes.com/News/biz/archives/2026/08/12/2003862320 | https://www.trendforce.com/news/2026/08/12/news-ases-spil-breaks-ground-on-nearly-twd-100b-plant-in-douliu-to-boost-cowos-capacity-operations-set-for-2028/
+ASE,SPIL Huwei (Yunlin),"Huwei, Yunlin",Taiwan,TW,Back-end,,,Operating,2025,Confirmed,yes,,,,Advanced packaging plant of SPIL (ASE group); first phase opened in Sept 2025,2025-09 Opening / first output,TrendForce (2026-08-12),https://www.trendforce.com/news/2026/08/12/news-ases-spil-breaks-ground-on-nearly-twd-100b-plant-in-douliu-to-boost-cowos-capacity-operations-set-for-2028/
+Amkor,Peoria advanced packaging campus,"Peoria, Arizona",United States,US,Back-end,,,Under construction,2028,Confirmed,yes,About $12B across two phases (initially $2B),CHIPS Act: up to about $400M (proposed),Over 1 million sq ft of cleanroom after phase 2,"First high-volume outsourced advanced packaging campus in the US. Apple and NVIDIA are lead customers; works with TSMC Arizona on CoWoS and InFO. Phase 1 building mid-2027, production early 2028; phase 2 built from late 2027 to end-2029",2023 Announced; 2025-10 Construction start; 2027-06 Building complete; 2028Q1 Opening / first output,Amkor (Business Wire) | KTAR News | The Next Web,https://www.nasdaq.com/press-release/amkor-technology-breaks-ground-new-semiconductor-advanced-packaging-and-test-campus | https://ktar.com/arizona-business/amkor-peoria-double-investment | https://thenextweb.com/news/amkor-arizona-phase-2-advanced-packaging-12bn
+Amkor,Bac Ninh (ATV),Bac Ninh,Vietnam,VN,Back-end,,,Operating,2023,Confirmed,yes,$1.6B through 2035,,,"Amkor's largest advanced packaging site: system-in-package and memory, including HBM integration. Opened Oct 2023",2023-10 Opening / first output,TrendForce (2026-04-20) | Amkor Vietnam,https://www.trendforce.com/news/2026/04/20/news-semiconductor-packaging-and-testing-capacity-race-intensifies-as-ase-samsung-and-amkor-announced-new-moves/ | https://amkor.com/vietnam
